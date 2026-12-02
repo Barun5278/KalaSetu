@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+env/
+ENV/
+
+# Mobile Node & Expo
+node_modules/
+mobile/node_modules/
+.expo/
+mobile/.expo/
+web-build/
+mobile/web-build/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+# ML artifacts and serialized model binaries
+backend/app/ml/artifacts/
+*.joblib
+*.pkl
+
+# Uploaded user/product media
+backend/uploads/
+uploads/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDE configurations
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
