@@ -1,0 +1,28 @@
+artisan_id,name,location,preferred_language,craft_specialty,contact_info,is_synthetic,products_count
+1,Ramprasad Maurya (Varanasi Weavers Guild),"Varanasi, Uttar Pradesh",Hindi,Handloom textiles,ramprasad.varanasi@artisanlink.org,False,9
+2,Devjibhai Premji Vankar (Bhujodi Weavers),"Bhuj, Gujarat",Gujarati,Handloom textiles,+91-98250-11223,False,9
+3,S. Kanchana & B. Ganesan (Kanchi Co-op),"Kanchipuram, Tamil Nadu",Tamil,Handloom textiles,+91-94440-22334,False,9
+4,K. Mallesh (Pochampally Handloom Society),"Pochampally, Telangana",Telugu,Handloom textiles,+91-98480-33445,False,9
+5,Fatima Begum (Chikan Heritage Collective),"Lucknow, Uttar Pradesh",Urdu,Embroidery,fatima.lucknow@artisanlink.org,False,12
+6,Leelaben Rabari (Kutch Mahila Sangathan),"Kutch, Gujarat",Gujarati,Embroidery,+91-97240-44556,False,12
+7,Sonam Dorjee (Kashmir Pashmina Guild),"Srinagar, Jammu & Kashmir",Kashmiri,Embroidery,+91-94190-55667,False,12
+8,Gopal Kumbhakar (Khurja Pottery Society),"Khurja, Uttar Pradesh",Hindi,Pottery and ceramics,+91-98370-66778,False,12
+9,Arvind Singh Rathore (Jaipur Blue Guild),"Jaipur, Rajasthan",Hindi,Pottery and ceramics,arvind.jaipur@artisanlink.org,False,12
+10,Paresh Kumbhakar (Panchmura Terracotta),"Bankura, West Bengal",Bengali,Pottery and ceramics,+91-94340-77889,False,12
+11,Maniram Suthar (Saharanpur Woodcraft Guild),"Saharanpur, Uttar Pradesh",Hindi,Wooden handicrafts,+91-97580-88990,False,9
+12,Ratan Lal (Channapatna Lacquerware Toy Co-op),"Channapatna, Karnataka",Kannada,Wooden handicrafts,ratan.channapatna@artisanlink.org,False,9
+13,Ghulam Nabi Dar (Kashmir Walnut Wood Guild),"Anantnag, Jammu & Kashmir",Kashmiri,Wooden handicrafts,+91-94191-11224,False,9
+14,Babulal Jangid (Marwar Heritage Woodcarvers),"Jodhpur, Rajasthan",Hindi,Wooden handicrafts,+91-94140-22335,False,9
+15,Mohammad Aslam (Moradabad Brass Art Guild),"Moradabad, Uttar Pradesh",Hindi,Metal crafts,aslam.brass@artisanlink.org,False,12
+16,Sukru Ram (Bastar Dhokra Bell Metal Society),"Bastar, Chhattisgarh",Hindi,Metal crafts,+91-94252-33446,False,12
+17,Murugan Achari (Thanjavur Art Plate Guild),"Thanjavur, Tamil Nadu",Tamil,Metal crafts,+91-94431-44557,False,12
+18,Shanti Meena (Jaipur Meenakari & Kundan),"Jaipur, Rajasthan",Hindi,Handmade jewellery,shanti.jewels@artisanlink.org,False,18
+19,Hemant Sonar (Cuttack Tarakasi Association),"Cuttack, Odisha",Odia,Handmade jewellery,+91-94370-55668,False,18
+20,Sunita Devi (Mithila Madhubani Artists Guild),"Madhubani, Bihar",Hindi,Home decor,sunita.madhubani@artisanlink.org,False,12
+21,Radhamohan Sahu (Raghurajpur Pattachitra),"Raghurajpur, Odisha",Odia,Home decor,+91-94372-66779,False,12
+22,Meenakshi Baiga (Gond Tribal Art Collective),"Dindori, Madhya Pradesh",Hindi,Home decor,+91-94243-77880,False,12
+23,Binodini Patra (Pipili Applique Association),"Pipili, Odisha",Odia,Bags and accessories,+91-94373-88991,False,18
+24,Moushumi Gogoi (Majuli Craft Collective),"Majuli, Assam",Assamese,Bags and accessories,moushumi.majuli@artisanlink.org,False,18
+25,Biren Das (Barpeta Cane & Bamboo Society),"Barpeta, Assam",Assamese,Bamboo and natural-fibre products,+91-94350-99002,False,12
+26,Chungkham Singh (Manipur Kauna Reed Craft),"Imphal, Manipur",Manipuri,Bamboo and natural-fibre products,chungkham.bamboo@artisanlink.org,False,12
+27,Subhashree Mahato (Purulia Sabai Grass Guild),"Purulia, West Bengal",Bengali,Bamboo and natural-fibre products,+91-94341-00112,False,12
