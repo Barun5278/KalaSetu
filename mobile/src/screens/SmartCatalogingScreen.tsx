@@ -78,6 +78,7 @@ export const SmartCatalogingScreen: React.FC<SmartCatalogingScreenProps> = ({ on
 
   const [priceDetails, setPriceDetails] = useState<PriceSuggestionResult | null>(null);
   const [translationStatusMessage, setTranslationStatusMessage] = useState<string | null>(null);
+  const [originalDescriptionBackup, setOriginalDescriptionBackup] = useState<string | null>(null);
 
   useEffect(() => {
     loadArtisans();
@@ -230,12 +231,24 @@ export const SmartCatalogingScreen: React.FC<SmartCatalogingScreenProps> = ({ on
 
     setIsTranslating(true);
     setTranslationStatusMessage(null);
+    const sourceText = originalDescriptionBackup || form.description;
+    if (!originalDescriptionBackup) {
+      setOriginalDescriptionBackup(form.description);
+    }
+
     try {
-      const res = await apiService.translateCatalogText(form.description, 'en', targetLangCode);
-      if (res.provider_status === 'configured' && res.translated_text) {
+      const res = await apiService.translateCatalogText(
+        sourceText,
+        'auto',
+        targetLangCode,
+        [form.name, form.material, form.location].filter(Boolean)
+      );
+      if ((res.provider_status === 'offline_nmt_ready' || res.provider_status === 'configured') && res.translated_text) {
         setForm(prev => ({ ...prev, description: res.translated_text! }));
-        setTranslationStatusMessage(`Translated to ${res.target_language.toUpperCase()} via AI provider.`);
-        Alert.alert('Translation Ready', `Description updated to ${res.target_language.toUpperCase()}. You can edit as needed.`);
+        const detectedLabel = res.detected_source_language ? `${res.detected_source_language.toUpperCase()} → ` : '';
+        setTranslationStatusMessage(
+          `✓ ${detectedLabel}${res.target_language.toUpperCase()} (${res.engine || 'offline-nmt'}${res.cached ? ' · cached' : ''}). Original preserved.`
+        );
       } else {
         setTranslationStatusMessage(`⚠️ ${res.message}`);
         Alert.alert('Translation Notice', res.message);
@@ -317,6 +330,7 @@ export const SmartCatalogingScreen: React.FC<SmartCatalogingScreenProps> = ({ on
   };
 
   const handleSubmit = async () => {
+    if (isSubmitting) return;
     if (!validate()) {
       Alert.alert('Incomplete Form', 'Please correct the highlighted fields before submitting.');
       return;
@@ -587,7 +601,7 @@ export const SmartCatalogingScreen: React.FC<SmartCatalogingScreenProps> = ({ on
           {errors.description && <Text style={styles.errorText}>{errors.description}</Text>}
 
           {/* Translation Action */}
-          <Text style={styles.subLabel}>Translate description to regional language:</Text>
+          <Text style={styles.subLabel}>Translate description offline (auto-detects source · zero API keys):</Text>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 12 }}>
             {DEMO_LANGUAGES.map(lang => (
               <TouchableOpacity
@@ -599,6 +613,17 @@ export const SmartCatalogingScreen: React.FC<SmartCatalogingScreenProps> = ({ on
                 <Text style={styles.langTranslateText}>→ {lang.label}</Text>
               </TouchableOpacity>
             ))}
+            {originalDescriptionBackup && (
+              <TouchableOpacity
+                style={[styles.langTranslateBtn, { borderColor: Colors.terracotta, backgroundColor: '#FDF0EF' }]}
+                onPress={() => {
+                  setForm(prev => ({ ...prev, description: originalDescriptionBackup }));
+                  setTranslationStatusMessage('Restored original description.');
+                }}
+              >
+                <Text style={[styles.langTranslateText, { color: Colors.terracotta }]}>↺ Restore Original</Text>
+              </TouchableOpacity>
+            )}
           </View>
 
           {isTranslating && (

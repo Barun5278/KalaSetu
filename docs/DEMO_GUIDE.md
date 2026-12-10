@@ -6,7 +6,7 @@
 
 > [!NOTE]
 > **Real Handicraft Dataset Notice**:
-> The catalog contains 324 authentic Geographical Indication (GI) products and 27 certified master artisan guilds and craft cooperatives (Varanasi Katan Silk, Madhubani Painting, Khurja Stoneware, Bastar Dhokra Bell Metal, Channapatna Lacquerware, etc.). Authentic materials, artisan labor costs, and regional provenances are documented directly in `data/real_artisan_handicrafts_dataset.csv`.
+> The production catalog in `backend/artisan_market.db` contains **2,147** unique real-world Indian handicraft records (**1,818** independently `VERIFIED` from TRIFED Tribes India & KSHDC Cauvery Emporium + **329** `PARTIALLY_VERIFIED` including the **324** original curated seed records, **0** `UNVERIFIED`), **50** artisan guilds/cooperatives, and **493** items matched against **408** official IP India Handicraft GI entries. The baseline `324`-record snapshot remains archived in `data/real_artisan_handicrafts_dataset.csv`.
 
 ---
 
@@ -96,25 +96,25 @@ In the mobile app, tap the **Settings** icon (bottom navigation bar):
 
 ## Step 5: Browse Catalog Products & Artisan Profiles
 
-1. Tap **Catalog** in the bottom navigation:
-   - View all 324 cataloged handicrafts.
-   - Filter by craft category chip (e.g., *Handloom textiles*, *Pottery and ceramics*, *Wooden handicrafts*, *Bamboo*).
-   - Use the live search bar to search for terms like `"silk"`, `"clay"`, or `"brass"`.
-2. Tap **Artisans**:
-   - Browse the 27 registered craftspeople across regional heritage clusters (Varanasi, Jaipur, Bastar, Madhubani, etc.).
-   - Tap an artisan profile (e.g., *Ramprasad Silk Weaver*) to view their bio, craft specialty, and list of linked products.
+1. Tap **Shop** in the navigation:
+   - Browse the **2,147** cataloged handicrafts via paginated batches (`48` items per page + *Load More*).
+   - Filter by craft category chip (e.g., *Wooden handicrafts* [556], *Handloom textiles* [500], *Metal crafts* [256], *Handmade jewellery* [161], *Embroidery* [158], *Pottery and ceramics* [151], *Bags and accessories* [143], *Home decor* [122], *Bamboo and natural-fibre products* [100]).
+   - Use the live search bar to search for terms like `"rosewood"`, `"bidri"`, `"silk"`, or `"dhokra"`.
+2. Tap **Artisan Guilds**:
+   - Browse all **50** registered artisan guilds and producer cooperatives (`27` heritage guilds + `23` verified TRIFED/Cauvery collectives).
+   - Tap an artisan profile (e.g., *KSHDC Cauvery Emporium Cooperative* or *Varanasi Weavers Guild*) to view its craft specialty and cataloged products.
 
 ---
 
 ## Step 6: View ML Clusters & Similar Product Recommendations
 
-1. In the **Catalog** tab, tap any product (e.g., *Banarasi Katan Silk Saree*):
+1. In the **Shop** tab, tap any product (e.g., *Banarasi Katan Silk Saree* or *Bidri Elephant Check Design*):
    - Scroll down to the **"AI-Powered Similar Handicrafts"** section.
-   - The app makes a live request to `GET /api/ml/similar/{product_id}`.
-   - Observe 3 to 4 content-similar recommendations with percentage similarity match based on TF-IDF cosine similarity.
+   - The app makes a live request to `GET /api/ml/similar/{product_id}` (served from cached artifacts in `~4.26 ms`).
+   - Observe content-similar recommendations ranked by TF-IDF cosine similarity (`98.7%` Top-1 and `96.8%` Precision@5 same-category accuracy across `2,147` items).
 2. In the interactive API docs ([http://127.0.0.1:8000/docs#/Machine%20Learning](http://127.0.0.1:8000/docs#/Machine%20Learning)):
-   - Execute `GET /api/ml/clusters` to inspect the 3 distinct K-Means clusters and data-derived cluster summaries (top terms, materials, and average prices).
-   - Execute `GET /api/ml/evaluation` to review unsupervised evaluation metrics (Silhouette score: $0.1634$, Davies-Bouldin index: $2.5722$).
+   - Execute `GET /api/ml/clusters` (`~2.35 ms` cached) to inspect the **12** unsupervised K-Means clusters (`k = 12`) and data-derived summaries.
+   - Execute `GET /api/ml/evaluation` to inspect the updated unsupervised metrics (Silhouette score: `0.3120`, Davies-Bouldin index: `1.6907`, Inertia: `842.57`, alongside DBSCAN exploratory findings: `63` clusters, `452` noise points).
 
 ---
 
@@ -224,8 +224,8 @@ All 75 automated checks will pass with 0 errors.
 ## Academic Presentation Checklist
 
 - [x] Backend running and Swagger UI accessible at `/docs`
-- [x] Exact dataset counts: 324 products, 27 artisans
-- [x] Unsupervised K-Means clustering and TF-IDF similarity working live
+- [x] Exact dataset counts: 2,147 unique craft products (1,818 verified, 329 partially verified, 493 GI-matched), 50 guilds/cooperatives
+- [x] Unsupervised K-Means clustering (`k = 12`, Silhouette `0.3120`) and TF-IDF similarity working live with mtime-validated caching
 - [x] Mobile app connected to live backend with zero demo simulation
 - [x] Pillow classical enhancement demonstrated with before/after comparison
 - [x] Deterministic text draft generation demonstrated without hallucination

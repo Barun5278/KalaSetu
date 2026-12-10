@@ -67,7 +67,16 @@ class ProductBase(BaseModel):
     location: str = Field(..., min_length=2, max_length=150, description="Origin cluster/region")
     language: str = Field("English", min_length=2, max_length=50, description="Catalog description language")
     tags: List[str] = Field(default_factory=list, description="Categorization and search tags")
-    image_path: Optional[str] = Field(None, max_length=255, description="Local or relative image path")
+    image_path: Optional[str] = Field(None, max_length=500, description="Local or relative image path or authorized URL")
+    source_name: Optional[str] = Field(None, max_length=160, description="Authoritative data source name")
+    source_url: Optional[str] = Field(None, max_length=500, description="Canonical source URL for verification")
+    source_type: Optional[str] = Field(None, max_length=60, description="Source classification (emporium, cooperative, gi_registry, seed)")
+    verification_status: Optional[str] = Field("VERIFIED", max_length=32, description="VERIFIED or PARTIALLY_VERIFIED")
+    gi_status: Optional[str] = Field("NOT_APPLICABLE", max_length=40, description="VERIFIED_GI, POTENTIAL_GI, or NOT_APPLICABLE")
+    gi_registration_reference: Optional[str] = Field(None, max_length=160, description="Official IP India GI application/registration reference")
+    image_source_url: Optional[str] = Field(None, max_length=500, description="Original image URL for attribution")
+    image_license: Optional[str] = Field(None, max_length=180, description="Licensing/copyright notice for the image")
+    last_verified_at: Optional[datetime] = Field(None, description="Timestamp of last automated/manual verification")
 
 
 class ProductCreate(ProductBase):

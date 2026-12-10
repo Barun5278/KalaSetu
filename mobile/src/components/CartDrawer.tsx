@@ -12,7 +12,8 @@ import {
 } from 'react-native';
 import { Colors } from '../theme/colors';
 import { useCart } from '../context/CartContext';
-import { getProductImage } from '../data/craftImages';
+import { getProductImage, selectSemanticImages } from '../data/craftImages';
+import { CraftImage } from './CraftImage';
 import { MagneticButton } from './motion/MagneticButton';
 
 interface CartDrawerProps {
@@ -145,7 +146,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   </View>
                   <Text style={styles.emptyTitle}>Your shopping bag is empty</Text>
                   <Text style={styles.emptySub}>
-                    Discover 324 authentic Geographical Indication crafts directly supporting certified master artisan guilds.
+                    Discover 2,147 authentic Indian handicrafts from TRIFED Tribes India, KSHDC Cauvery Emporium, and certified regional guilds.
                   </Text>
                   <MagneticButton
                     style={styles.continueShoppingBtn}
@@ -158,8 +159,9 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 <ScrollView style={styles.itemList} showsVerticalScrollIndicator={false}>
                   {cart.map((item, index) => (
                     <View key={`${item.product.id}-${item.variant || index}`} style={styles.itemRow}>
-                      <Image
+                      <CraftImage
                         source={getProductImage(item.product)}
+                        fallbackSource={selectSemanticImages(item.product)[0]}
                         style={styles.cartItemThumb}
                         resizeMode="cover"
                       />

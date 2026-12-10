@@ -6,8 +6,12 @@ FastAPI router for Phase 6 Smart Cataloging endpoints:
 - Transparent cost-plus price suggestions
 """
 
-from fastapi import APIRouter, File, UploadFile, HTTPException, status
+from fastapi import APIRouter, Depends, File, UploadFile, HTTPException, status
+from sqlalchemy.orm import Session
+from backend.app.database import get_db
 from backend.app.schemas_cataloging import (
+    BatchTranslationRequest,
+    BatchTranslationResponse,
     ImageUploadResponse,
     ImageEnhanceRequest,
     ImageEnhanceResponse,
@@ -20,6 +24,7 @@ from backend.app.schemas_cataloging import (
 )
 from backend.app.services.image_processor import image_processing_service
 from backend.app.services.pricing_service import pricing_service
+from backend.app.services.offline_translator import normalize_lang_code
 from backend.app.services.ai_provider import (
     ai_provider_service,
     SUPPORTED_LANGUAGES,
@@ -84,23 +89,36 @@ async def generate_description(payload: DescriptionGenerateRequest):
     return DescriptionGenerateResponse(**result)
 
 
+@router.get(
+    "/languages",
+    summary="List supported offline translation languages",
+)
+def list_supported_languages():
+    return {
+        "languages": [{"code": k, "name": v} for k, v in SUPPORTED_LANGUAGES.items()],
+        "supports_auto_detect": True,
+        "requires_api_key": False,
+        "engine": "offline-marianmt",
+    }
+
+
 @router.post(
     "/translate",
     response_model=TranslationResponse,
-    summary="Translate catalog content to regional languages",
+    summary="Translate catalog content offline without API keys",
     description=(
-        "Translates craft descriptions between supported regional Indian languages and English. "
-        "Returns provider_status='provider_unavailable' with honest notice when no external translation key is configured."
+        "Translates craft descriptions across Indian regional languages and English "
+        "using local open-source MarianMT neural models, auto-detection, and SQLite caching."
     ),
 )
-async def translate_text(payload: TranslationRequest):
-    src = payload.source_language.strip().lower()
-    tgt = payload.target_language.strip().lower()
+async def translate_text(payload: TranslationRequest, db: Session = Depends(get_db)):
+    src = normalize_lang_code(payload.source_language)
+    tgt = normalize_lang_code(payload.target_language)
 
-    if src not in SUPPORTED_LANGUAGES:
+    if src != "auto" and src not in SUPPORTED_LANGUAGES:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
-            detail=f"Unsupported source language '{src}'. Supported codes: {list(SUPPORTED_LANGUAGES.keys())}",
+            detail=f"Unsupported source language '{src}'. Supported codes: {list(SUPPORTED_LANGUAGES.keys())} or 'auto'.",
         )
     if tgt not in SUPPORTED_LANGUAGES:
         raise HTTPException(
@@ -112,8 +130,46 @@ async def translate_text(payload: TranslationRequest):
         text=payload.text,
         source_language=src,
         target_language=tgt,
+        preserve_terms=payload.preserve_terms,
+        db=db,
     )
     return TranslationResponse(**result)
+
+
+@router.post(
+    "/translate-batch",
+    response_model=BatchTranslationResponse,
+    summary="Batch translate UI labels or multiple craft snippets offline",
+)
+async def translate_batch(payload: BatchTranslationRequest, db: Session = Depends(get_db)):
+    src = normalize_lang_code(payload.source_language)
+    tgt = normalize_lang_code(payload.target_language)
+    if tgt not in SUPPORTED_LANGUAGES:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail=f"Unsupported target language '{tgt}'. Supported codes: {list(SUPPORTED_LANGUAGES.keys())}",
+        )
+
+    out: dict = {}
+    cached_hits = 0
+    for item in payload.items:
+        res = await ai_provider_service.translate_text(
+            text=item.text,
+            source_language=src,
+            target_language=tgt,
+            db=db,
+        )
+        out[item.key] = res.get("translated_text") or item.text
+        if res.get("cached"):
+            cached_hits += 1
+
+    return BatchTranslationResponse(
+        target_language=tgt,
+        translations=out,
+        provider_status="offline_nmt_ready",
+        cached_hits=cached_hits,
+        message=f"Translated {len(out)} items offline to {SUPPORTED_LANGUAGES[tgt]}.",
+    )
 
 
 @router.post(

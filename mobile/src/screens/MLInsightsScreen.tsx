@@ -77,7 +77,7 @@ export const MLInsightsScreen: React.FC = () => {
           </View>
           <Text style={styles.headerTitle}>Unsupervised Craft Market Intelligence</Text>
           <Text style={styles.headerSubtitle}>
-            Clustering 324 real handicrafts via TF-IDF semantic embeddings and normalized manufacturing cost vectors.
+            Clustering {metrics ? metrics.sample_count.toLocaleString() : '2,147'} real handicrafts via TF-IDF semantic embeddings and normalized numeric feature vectors.
           </Text>
         </View>
 
@@ -108,7 +108,7 @@ export const MLInsightsScreen: React.FC = () => {
       <View style={styles.statTilesGrid}>
         <StatTile
           label="Optimal Clusters"
-          value={metrics ? `k = ${metrics.selected_k}` : 'k = 8'}
+          value={metrics ? `k = ${metrics.selected_k}` : 'k = 12'}
           subValue="Candidate grid range: 3 to 12"
           trend="Grid Optimized"
           trendDirection="up"
@@ -117,7 +117,7 @@ export const MLInsightsScreen: React.FC = () => {
         />
         <StatTile
           label="Silhouette Score"
-          value={metrics ? metrics.silhouette_score.toFixed(4) : '0.1855'}
+          value={metrics ? metrics.silhouette_score.toFixed(4) : '0.3120'}
           subValue="Real artisan data score"
           trend="Real Dataset"
           trendDirection="up"
@@ -126,7 +126,7 @@ export const MLInsightsScreen: React.FC = () => {
         />
         <StatTile
           label="Davies-Bouldin Index"
-          value={metrics ? metrics.davies_bouldin_index.toFixed(4) : '1.3412'}
+          value={metrics ? metrics.davies_bouldin_index.toFixed(4) : '1.6907'}
           subValue="Cluster compactness"
           trend="Cohesive"
           trendDirection="up"
@@ -135,7 +135,7 @@ export const MLInsightsScreen: React.FC = () => {
         />
         <StatTile
           label="Model Inertia (WCSS)"
-          value={metrics ? metrics.inertia.toFixed(1) : '198.4'}
+          value={metrics ? metrics.inertia.toFixed(1) : '842.6'}
           subValue="Within-cluster sum of squares"
           trend="Euclidean"
           trendDirection="neutral"

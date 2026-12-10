@@ -54,7 +54,17 @@ export const API_CONFIG = {
     CATALOGING_ENHANCE_IMAGE: '/api/cataloging/enhance-image',
     CATALOGING_GENERATE_DESCRIPTION: '/api/cataloging/generate-description',
     CATALOGING_TRANSLATE: '/api/cataloging/translate',
+    CATALOGING_TRANSLATE_BATCH: '/api/cataloging/translate-batch',
+    CATALOGING_LANGUAGES: '/api/cataloging/languages',
     CATALOGING_SUGGEST_PRICE: '/api/cataloging/suggest-price',
+    PROFILES: '/api/profiles',
+    PROFILES_REGISTER: '/api/profiles/register',
+    PROFILES_LOGIN: '/api/profiles/login',
+    PROFILES_DEMO_UNLOCK: (id: number) => `/api/profiles/demo-unlock/${id}`,
+    PROFILES_ME: '/api/profiles/me',
+    PROFILES_ME_STATE: '/api/profiles/me/state',
+    PROFILES_LOGOUT: '/api/profiles/logout',
+    PROFILES_DELETE: (id: number) => `/api/profiles/${id}`,
   },
 };
 

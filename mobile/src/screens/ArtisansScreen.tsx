@@ -158,7 +158,7 @@ export const ArtisansScreen: React.FC<ArtisansScreenProps> = ({ onSelectArtisan 
   };
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
+    <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={true}>
       {/* Rich Editorial Guild Directory Header */}
       <View style={styles.headerBand}>
         <View style={styles.inner}>

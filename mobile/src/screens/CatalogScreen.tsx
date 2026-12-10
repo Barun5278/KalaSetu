@@ -19,7 +19,8 @@ import { QuickViewModal } from '../components/QuickViewModal';
 import { CRAFT_CATEGORIES } from '../data/demoData';
 import { Product } from '../types';
 import { apiService } from '../services/api';
-import { getProductImage } from '../data/craftImages';
+import { getProductImage, selectSemanticImages } from '../data/craftImages';
+import { CraftImage } from '../components/CraftImage';
 
 interface CatalogScreenProps {
   initialCategory?: string;
@@ -59,7 +60,10 @@ export const CatalogScreen: React.FC<CatalogScreenProps> = ({
   }, [initialSearch]);
 
   useEffect(() => {
-    loadProducts(1, false);
+    const timer = setTimeout(() => {
+      loadProducts(1, false);
+    }, search ? 240 : 0);
+    return () => clearTimeout(timer);
   }, [selectedCategory, search]);
 
   const loadProducts = async (page: number = 1, append: boolean = false) => {
@@ -101,7 +105,7 @@ export const CatalogScreen: React.FC<CatalogScreenProps> = ({
   });
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
+    <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={true}>
       {/* Luxury Shop Header Banner */}
       <View style={styles.bannerSection}>
         <View style={styles.inner}>
@@ -281,8 +285,9 @@ export const CatalogScreen: React.FC<CatalogScreenProps> = ({
                   #{p.id}
                 </Text>
                 <View style={[styles.productNameCell, { flex: 2.5 }]}>
-                  <Image
+                  <CraftImage
                     source={getProductImage(p)}
+                    fallbackSource={selectSemanticImages(p)[0]}
                     style={styles.tableRowThumb}
                     resizeMode="cover"
                   />

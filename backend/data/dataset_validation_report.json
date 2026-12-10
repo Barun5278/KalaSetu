@@ -1,0 +1,149 @@
+{
+  "total_products": 2147,
+  "total_artisans_and_cooperatives": 50,
+  "original_records": 324,
+  "new_real_records": 1823,
+  "distinct_product_identities": 2147,
+  "verification_distribution": {
+    "PARTIALLY_VERIFIED": 329,
+    "VERIFIED": 1818
+  },
+  "gi_distribution": {
+    "VERIFIED_GI": 493,
+    "NOT_APPLICABLE": 1654
+  },
+  "source_distribution": {
+    "KalaSetu Original Heritage Catalog (324)": 324,
+    "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)": 1172,
+    "KSHDC Cauvery Handicrafts Emporium (Govt. of Karnataka)": 651
+  },
+  "source_type_distribution": {
+    "curated_heritage_seed": 324,
+    "tribal_cooperative_portal": 1172,
+    "government_emporium": 651
+  },
+  "image_license_distribution": {
+    "Curated Local Studio & Wikimedia Commons Reference": 324,
+    "All Rights Reserved - Official TRIFED / Tribes India Listing (Linked with Attribution)": 1172,
+    "All Rights Reserved - Official KSHDC Cauvery Emporium Listing (Linked with Attribution)": 651
+  },
+  "category_distribution": {
+    "Wooden handicrafts": 556,
+    "Handloom textiles": 500,
+    "Metal crafts": 256,
+    "Handmade jewellery": 161,
+    "Embroidery": 158,
+    "Pottery and ceramics": 151,
+    "Bags and accessories": 143,
+    "Home decor": 122,
+    "Bamboo and natural-fibre products": 100
+  },
+  "state_region_distribution": {
+    "India (TRIFED Pan-India Artisans)": 783,
+    "Karnataka": 663,
+    "Rajasthan": 97,
+    "Chhattisgarh": 83,
+    "West Bengal": 68,
+    "Uttar Pradesh": 54,
+    "Odisha": 48,
+    "Assam": 43,
+    "Maharashtra": 34,
+    "Central & Eastern India": 31,
+    "Himachal Pradesh": 30,
+    "Madhya Pradesh": 29,
+    "Manipur": 29,
+    "Gujarat": 27,
+    "Jharkhand": 27,
+    "Tamil Nadu": 22,
+    "Jammu & Kashmir": 21,
+    "Bihar": 17,
+    "Telangana": 12,
+    "Uttarakhand": 8,
+    "Ladakh": 8,
+    "Goa": 8,
+    "Meghalaya": 2,
+    "Andhra Pradesh": 2,
+    "Arunachal Pradesh": 1
+  },
+  "integrity_checks": {
+    "unverified_in_production_count": 0,
+    "missing_source_url_new_count": 0,
+    "missing_image_count": 0,
+    "non_positive_price_count": 0,
+    "duplicate_source_url_count": 0,
+    "duplicate_new_image_url_count": 0,
+    "duplicate_normalized_identity_count": 0
+  },
+  "sample_gi_verified": [
+    {
+      "id": 361,
+      "name": "Blue Pottery Blue Polka Door Knob",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/blue-pottery-blue-polka-door-knob-16071-dh8ju-lwddl-5kpip-cghqo"
+    },
+    {
+      "id": 389,
+      "name": "Tribes India Handcrafted Decorative Shank – Jaipur Blue Pottery Masterpiece D5",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/q9bjf"
+    },
+    {
+      "id": 392,
+      "name": "Tribes India Handcrafted Blue Pottery Shank – Vibrant Floral Auspiciousness D2",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/3rxmf"
+    },
+    {
+      "id": 394,
+      "name": "Tribes India Handcrafted Blue Pottery Floral Tea Set – Sip in Royal Elegance D7",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/qh8vz"
+    },
+    {
+      "id": 395,
+      "name": "Tribes India Handcrafted Blue Pottery Floral Tea Set – Sip in Royal Elegance D2",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/un1gt"
+    },
+    {
+      "id": 396,
+      "name": "Tribes India Blue Pottery Tea Set – A Heritage Brew in Artistic Style D6",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/uwaou"
+    },
+    {
+      "id": 398,
+      "name": "Artisan-Made Blue Pottery Ash Tray – Elegant & Functional Décor Piece D2",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/lr2sj"
+    },
+    {
+      "id": 399,
+      "name": "Tribes India Handcrafted Blue Pottery Ash Tray – Timeless Jaipur Art D1",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/d3rzh"
+    },
+    {
+      "id": 400,
+      "name": "Tribes India Floral Blue Pottery Candle Stand Collection – Light & Legacy D4",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/resck"
+    },
+    {
+      "id": 401,
+      "name": "Tribes India Elegant Jaipur Blue Pottery Candle Holders – Heritage Glow D3",
+      "source_name": "TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)",
+      "gi_registration_reference": "IP India GI App No. 66 - Blue Pottery of Jaipur (Rajasthan)",
+      "source_url": "https://tribesindia.com/product/7fwxi"
+    }
+  ]
+}

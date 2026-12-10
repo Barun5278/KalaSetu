@@ -1,0 +1,127 @@
+{
+  "label": "after_2147",
+  "sample_count": 2147,
+  "ml_timings_sec": {
+    "feature_pipeline_fit_transform": 0.5254,
+    "kmeans_select_best_k_and_eval": 4.2121,
+    "similarity_engine_fit": 0.2299,
+    "similarity_25_queries_ms": 28.15
+  },
+  "ml_metrics": {
+    "sample_count": 2147,
+    "cluster_count": 12,
+    "cluster_sizes": {
+      "cluster_0": 138,
+      "cluster_1": 323,
+      "cluster_2": 181,
+      "cluster_3": 153,
+      "cluster_4": 169,
+      "cluster_5": 108,
+      "cluster_6": 182,
+      "cluster_7": 299,
+      "cluster_8": 134,
+      "cluster_9": 110,
+      "cluster_10": 233,
+      "cluster_11": 117
+    },
+    "inertia": 842.572,
+    "silhouette_score": 0.312,
+    "davies_bouldin_index": 1.6907,
+    "notes": [],
+    "selected_k": 12,
+    "candidate_evaluations": [
+      {
+        "k": 3,
+        "silhouette_score": 0.166,
+        "davies_bouldin_index": 2.2628,
+        "inertia": 1428.3822
+      },
+      {
+        "k": 4,
+        "silhouette_score": 0.1799,
+        "davies_bouldin_index": 1.9948,
+        "inertia": 1313.9048
+      },
+      {
+        "k": 5,
+        "silhouette_score": 0.2037,
+        "davies_bouldin_index": 2.1433,
+        "inertia": 1229.7045
+      },
+      {
+        "k": 6,
+        "silhouette_score": 0.219,
+        "davies_bouldin_index": 1.892,
+        "inertia": 1146.2709
+      },
+      {
+        "k": 7,
+        "silhouette_score": 0.2351,
+        "davies_bouldin_index": 2.0512,
+        "inertia": 1086.9265
+      },
+      {
+        "k": 8,
+        "silhouette_score": 0.2676,
+        "davies_bouldin_index": 1.9388,
+        "inertia": 1011.2236
+      },
+      {
+        "k": 9,
+        "silhouette_score": 0.2862,
+        "davies_bouldin_index": 1.8412,
+        "inertia": 953.4518
+      },
+      {
+        "k": 10,
+        "silhouette_score": 0.297,
+        "davies_bouldin_index": 1.7767,
+        "inertia": 914.1579
+      },
+      {
+        "k": 12,
+        "silhouette_score": 0.3112,
+        "davies_bouldin_index": 1.6312,
+        "inertia": 843.6134
+      }
+    ]
+  },
+  "api_timings_ms": {
+    "products_page1_48": {
+      "status": 200,
+      "avg_ms": 3.97,
+      "min_ms": 3.31,
+      "max_ms": 4.73
+    },
+    "products_category_filter": {
+      "status": 200,
+      "avg_ms": 4.91,
+      "min_ms": 4.18,
+      "max_ms": 5.93
+    },
+    "products_search": {
+      "status": 200,
+      "avg_ms": 14.69,
+      "min_ms": 13.7,
+      "max_ms": 17.5
+    },
+    "artisans_list": {
+      "status": 200,
+      "avg_ms": 72.04,
+      "min_ms": 46.04,
+      "max_ms": 113.94
+    },
+    "ml_clusters": {
+      "status": 200,
+      "avg_ms": 2.35,
+      "min_ms": 1.76,
+      "max_ms": 3.36
+    },
+    "ml_similar_1": {
+      "status": 200,
+      "avg_ms": 4.26,
+      "min_ms": 3.66,
+      "max_ms": 5.41
+    }
+  }
+}

@@ -91,7 +91,7 @@ export const WishlistScreen: React.FC<WishlistScreenProps> = ({
               Tap the heart icon on any handcrafted product card to save authentic GI pieces here.
             </Text>
             <MagneticButton style={styles.discoverBtn} onPress={onNavigateToCatalog}>
-              <Text style={styles.discoverBtnText}>Explore 324 Crafts →</Text>
+              <Text style={styles.discoverBtnText}>Explore 2,147 Crafts →</Text>
             </MagneticButton>
           </View>
         ) : (

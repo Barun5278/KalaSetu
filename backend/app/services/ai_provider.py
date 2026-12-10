@@ -19,17 +19,10 @@ from abc import ABC, abstractmethod
 from typing import Dict, Any, List, Optional
 import httpx
 
-SUPPORTED_LANGUAGES = {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "gu": "Gujarati",
-    "or": "Odia",
-    "as": "Assamese",
-    "kn": "Kannada",
-}
+from backend.app.services.offline_translator import (
+    SUPPORTED_LANGUAGES,
+    offline_translation_service,
+)
 
 
 class BaseAIProvider(ABC):
@@ -256,81 +249,22 @@ class ExternalAIProvider(BaseAIProvider):
     async def translate_text(
         self,
         text: str,
-        source_language: str,
-        target_language: str,
+        source_language: str = "auto",
+        target_language: str = "hi",
+        preserve_terms: Optional[List[str]] = None,
+        db: Any = None,
     ) -> Dict[str, Any]:
-        src_clean = source_language.strip().lower()
-        tgt_clean = target_language.strip().lower()
-
-        src_name = SUPPORTED_LANGUAGES.get(src_clean, src_clean.title())
-        tgt_name = SUPPORTED_LANGUAGES.get(tgt_clean, tgt_clean.title())
-
-        # If source and target are the same, return directly
-        if src_clean == tgt_clean:
-            return {
-                "translated_text": text,
-                "source_language": src_clean,
-                "target_language": tgt_clean,
-                "provider_status": "configured",
-                "message": f"Source and target languages are identical ({src_name}).",
-            }
-
-        if not self.is_available():
-            return {
-                "translated_text": None,
-                "source_language": src_clean,
-                "target_language": tgt_clean,
-                "provider_status": "provider_unavailable",
-                "message": (
-                    f"External AI translation provider not configured (GEMINI_API_KEY absent). "
-                    f"Automatic translation from {src_name} to {tgt_name} requires an API key in backend environment."
-                ),
-            }
-
-        prompt = (
-            f"You are a translation assistant for Indian rural craftspeople.\n"
-            f"Translate the following product description accurately from {src_name} to {tgt_name}.\n"
-            "STRICT RULES:\n"
-            "1. Preserve technical craft terminology, artisan names, and numerical measurements.\n"
-            "2. Return ONLY the translated text without commentary or preamble.\n\n"
-            f"TEXT TO TRANSLATE:\n{text}"
+        """
+        Offline-first neural translation using local Helsinki-NLP MarianMT models.
+        Operates independently without requiring any external API keys.
+        """
+        return offline_translation_service.translate(
+            text=text,
+            source_language=source_language,
+            target_language=target_language,
+            preserve_terms=preserve_terms,
+            db=db,
         )
-
-        try:
-            if self.gemini_key:
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={self.gemini_key}"
-                payload = {
-                    "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"temperature": 0.1},
-                }
-                async with httpx.AsyncClient(timeout=self.timeout) as client:
-                    resp = await client.post(url, json=payload)
-                    if resp.status_code == 200:
-                        data = resp.json()
-                        translated = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-                        return {
-                            "translated_text": translated,
-                            "source_language": src_clean,
-                            "target_language": tgt_clean,
-                            "provider_status": "configured",
-                            "message": f"Successfully translated from {src_name} to {tgt_name} via Gemini.",
-                        }
-        except Exception as ex:
-            return {
-                "translated_text": None,
-                "source_language": src_clean,
-                "target_language": tgt_clean,
-                "provider_status": "provider_unavailable",
-                "message": f"Translation provider request failed: {str(ex)}",
-            }
-
-        return {
-            "translated_text": None,
-            "source_language": src_clean,
-            "target_language": tgt_clean,
-            "provider_status": "provider_unavailable",
-            "message": "Translation provider unavailable.",
-        }
 
 
 ai_provider_service = ExternalAIProvider()

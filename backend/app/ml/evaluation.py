@@ -67,7 +67,7 @@ def evaluate_clustering(
 
     # Compute Silhouette Score
     try:
-        # If dataset is very large, sample_size can be used; for our 324+ items full computation is fast and exact
+        # Full exact computation across all 2,147+ real records remains fast in-memory
         sil_val = float(silhouette_score(eval_X, eval_labels, metric="euclidean"))
         metrics["silhouette_score"] = round(sil_val, 4)
     except Exception as e:

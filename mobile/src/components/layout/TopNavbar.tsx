@@ -44,6 +44,11 @@ export const TopNavbar: React.FC<TopNavbarProps> = ({
     wishlistIds,
     setIsCartOpen,
     user,
+    profiles,
+    unlockedProfileIds,
+    profileSwitching,
+    switchProfile,
+    logoutUser,
     setIsAuthModalOpen,
     switchRole,
   } = useCart();
@@ -316,6 +321,50 @@ export const TopNavbar: React.FC<TopNavbarProps> = ({
 
             <View style={styles.menuDivider} />
 
+            {/* Seamless Multi-Profile Quick Switcher */}
+            {profiles.length > 0 && (
+              <View style={{ paddingHorizontal: 16, paddingVertical: 6 }}>
+                <Text style={{ fontSize: 9.5, fontFamily: 'monospace', fontWeight: '800', color: Colors.textMuted, letterSpacing: 1, marginBottom: 6 }}>
+                  {profileSwitching ? 'SWITCHING PROFILE...' : 'SWITCH PROFILE'}
+                </Text>
+                {profiles.slice(0, 5).map((prof) => {
+                  const isCurrent = user.isAuthenticated && user.id === prof.id;
+                  const isUnlocked = unlockedProfileIds.includes(prof.id) || prof.is_seeded;
+                  return (
+                    <TouchableOpacity
+                      key={prof.id}
+                      style={[
+                        styles.menuRow,
+                        { paddingHorizontal: 8, paddingVertical: 7, borderRadius: 10 },
+                        isCurrent && { backgroundColor: Colors.surfaceLight },
+                      ]}
+                      disabled={profileSwitching}
+                      onPress={async () => {
+                        if (isCurrent) return;
+                        const res = await switchProfile(prof.id);
+                        setShowProfileMenu(false);
+                        if (!res.ok && res.needsPassword) {
+                          setIsAuthModalOpen(true);
+                        }
+                      }}
+                    >
+                      <Text style={styles.menuIcon}>{isCurrent ? '✓' : isUnlocked ? '◉' : '🔒'}</Text>
+                      <View style={{ flex: 1 }}>
+                        <Text style={[styles.menuRowText, isCurrent && { color: Colors.purpleDeep, fontWeight: '800' }]} numberOfLines={1}>
+                          {prof.name}
+                        </Text>
+                        <Text style={{ fontSize: 9.5, color: Colors.textMuted }}>
+                          {prof.role.toUpperCase()} · {prof.city}
+                        </Text>
+                      </View>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+            )}
+
+            <View style={styles.menuDivider} />
+
             <TouchableOpacity
               style={styles.menuRow}
               onPress={() => {
@@ -325,9 +374,24 @@ export const TopNavbar: React.FC<TopNavbarProps> = ({
             >
               <Text style={styles.menuIcon}>🔐</Text>
               <Text style={[styles.menuRowText, { color: Colors.purpleDeep, fontWeight: '800' }]}>
-                Login / Register / Switch Role
+                Manage / Add Profiles
               </Text>
             </TouchableOpacity>
+
+            {user.isAuthenticated && (
+              <TouchableOpacity
+                style={styles.menuRow}
+                onPress={async () => {
+                  setShowProfileMenu(false);
+                  await logoutUser();
+                }}
+              >
+                <Text style={styles.menuIcon}>🚪</Text>
+                <Text style={[styles.menuRowText, { color: Colors.terracotta, fontWeight: '700' }]}>
+                  Sign Out Active Profile
+                </Text>
+              </TouchableOpacity>
+            )}
 
             <TouchableOpacity
               style={styles.menuRow}

@@ -150,11 +150,48 @@ export interface CatalogDraftResult {
 }
 
 export interface TranslationResult {
+  original_text?: string;
   translated_text: string | null;
   source_language: string;
+  detected_source_language?: string;
   target_language: string;
   provider_status: string;
+  engine?: string;
+  cached?: boolean;
+  latency_ms?: number;
   message: string;
+}
+
+export interface BatchTranslationResult {
+  target_language: string;
+  translations: Record<string, string>;
+  provider_status: string;
+  cached_hits: number;
+  message: string;
+}
+
+export interface PublicProfileCard {
+  id: number;
+  name: string;
+  role: 'buyer' | 'artisan' | 'archivist';
+  city: string;
+  preferred_language: string;
+  artisan_guild_id?: number | null;
+  is_seeded?: boolean;
+}
+
+export interface PrivateProfileData extends PublicProfileCard {
+  email: string;
+  wishlist_ids: number[];
+  cart_items: Array<{ product: Product; quantity: number; variant?: string }>;
+  orders: any[];
+  created_at?: string;
+}
+
+export interface AuthSessionResponse {
+  token: string;
+  expires_at: string;
+  profile: PrivateProfileData;
 }
 
 export interface PriceSuggestionResult {

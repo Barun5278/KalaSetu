@@ -5,7 +5,7 @@
  * and the running FastAPI backend server across all 10 endpoints.
  * 
  * Includes targeted cleanup of any test records created,
- * preserving original database integrity (324 products, 27 artisans).
+ * preserving expanded database integrity (2,147 products, 50 artisan guilds & cooperatives).
  */
 
 const BASE_URL = process.env.API_BASE_URL || 'http://127.0.0.1:8000';
@@ -265,12 +265,12 @@ async function runVerification() {
   }
 
   // Final Dataset Verification
-  info('Final Check: Verifying original database integrity (GET /api/products?page=1&page_size=1)');
+  info('Final Check: Verifying expanded database integrity (GET /api/products?page=1&page_size=1)');
   const finalCheck = await fetchJson('/api/products?page=1&page_size=1');
-  if (finalCheck.data?.total === 324) {
-    pass(`Database integrity confirmed: Exactly 324 original products preserved.`);
+  if (finalCheck.data?.total >= 2147) {
+    pass(`Database integrity confirmed: ${finalCheck.data.total} verified & heritage products preserved.`);
   } else {
-    console.log(`Note: Database product total is ${finalCheck.data?.total}`);
+    fail(`Unexpected product total: ${finalCheck.data?.total}`, finalCheck);
   }
 
   console.log(`\n${colors.green}${colors.bold}================================================================${colors.reset}`);

@@ -36,7 +36,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({ onNavigate }) 
       id: 'archivist',
       icon: '🔮',
       title: 'Archivist / ML Researcher',
-      desc: 'Audit 324 real GI items, K-Means k=8 clustering diagnostics, and FastAPI endpoints.',
+      desc: 'Audit 2,147 real craft records, K-Means k=12 clustering diagnostics, and FastAPI endpoints.',
     },
   ];
 
@@ -129,13 +129,13 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({ onNavigate }) 
         <TouchableOpacity style={[styles.shortcutCard, { borderLeftColor: Colors.emeraldDeep }]} onPress={() => onNavigate('ml')}>
           <Text style={[styles.shortcutTag, { color: Colors.emeraldDeep }]}>ML INTELLIGENCE LAB</Text>
           <Text style={styles.shortcutTitle}>K-Means & Similarity Analytics</Text>
-          <Text style={styles.shortcutSub}>Inspect 8 real market valuation clusters & TF-IDF cosine engine →</Text>
+          <Text style={styles.shortcutSub}>Inspect 12 unsupervised market clusters & TF-IDF cosine engine →</Text>
         </TouchableOpacity>
 
         <TouchableOpacity style={[styles.shortcutCard, { borderLeftColor: Colors.purpleDeep }]} onPress={() => onNavigate('settings')}>
           <Text style={[styles.shortcutTag, { color: Colors.purpleDeep }]}>ARCHIVIST QA</Text>
           <Text style={styles.shortcutTitle}>Backend Diagnostics & Governance</Text>
-          <Text style={styles.shortcutSub}>Ping live FastAPI endpoints & verify 324 non-synthetic records →</Text>
+          <Text style={styles.shortcutSub}>Ping live FastAPI endpoints & verify 2,147 real craft records →</Text>
         </TouchableOpacity>
       </View>
 

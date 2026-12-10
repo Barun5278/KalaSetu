@@ -6,6 +6,7 @@ Supports listing with pagination, filtering, creation, detail retrieval, updates
 import math
 from typing import Optional
 from fastapi import APIRouter, Depends, HTTPException, Query, status
+from sqlalchemy import or_
 from sqlalchemy.orm import Session
 
 from backend.app.database import get_db
@@ -35,6 +36,7 @@ def list_products(
     category: Optional[str] = Query(None, description="Filter by craft category (case-insensitive substring match)"),
     material: Optional[str] = Query(None, description="Filter by raw material (case-insensitive substring match)"),
     location: Optional[str] = Query(None, description="Filter by artisan location / cluster (case-insensitive substring match)"),
+    search: Optional[str] = Query(None, description="Search query across product name, material, location, and description"),
     db: Session = Depends(get_db),
 ):
     query = db.query(Product)
@@ -45,6 +47,17 @@ def list_products(
         query = query.filter(Product.material.ilike(f"%{material.strip()}%"))
     if location:
         query = query.filter(Product.location.ilike(f"%{location.strip()}%"))
+    if search and search.strip():
+        q = f"%{search.strip()}%"
+        query = query.filter(
+            or_(
+                Product.name.ilike(q),
+                Product.description.ilike(q),
+                Product.material.ilike(q),
+                Product.location.ilike(q),
+                Product.category.ilike(q),
+            )
+        )
 
     total = query.count()
     total_pages = math.ceil(total / page_size) if total > 0 else 0
@@ -80,7 +93,19 @@ def create_product(
             detail=f"Artisan with ID {payload.artisan_id} does not exist. Cannot create product.",
         )
 
-    product = Product(**payload.model_dump())
+    data = payload.model_dump()
+    if not data.get("image_path"):
+        # Assign a relevant persisted category craft image automatically when omitted
+        cat_match = (
+            db.query(Product)
+            .filter(Product.category == payload.category, Product.image_path.isnot(None))
+            .order_by(Product.id.asc())
+            .first()
+        )
+        if cat_match and cat_match.image_path:
+            data["image_path"] = cat_match.image_path
+
+    product = Product(**data)
     db.add(product)
     db.commit()
     db.refresh(product)

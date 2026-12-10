@@ -196,7 +196,7 @@ class TestPhase6SmartCataloging(unittest.TestCase):
     # ========================================================================
 
     def test_translate_provider_unavailable(self):
-        # Default behavior when no API key configured
+        # Verify offline-first translation succeeds without any external API key
         payload = {
             "text": "Handcrafted brass idol made in Moradabad.",
             "source_language": "en",
@@ -205,9 +205,9 @@ class TestPhase6SmartCataloging(unittest.TestCase):
         response = self.client.post("/api/cataloging/translate", json=payload)
         self.assertEqual(response.status_code, 200)
         data = response.json()
-        self.assertIsNone(data["translated_text"])
-        self.assertEqual(data["provider_status"], "provider_unavailable")
-        self.assertIn("not configured", data["message"])
+        self.assertTrue(bool(data["translated_text"]))
+        self.assertEqual(data["provider_status"], "offline_nmt_ready")
+        self.assertEqual(data["original_text"], payload["text"])
 
     def test_translate_same_language(self):
         payload = {
@@ -219,7 +219,7 @@ class TestPhase6SmartCataloging(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         data = response.json()
         self.assertEqual(data["translated_text"], "Same language test string.")
-        self.assertEqual(data["provider_status"], "configured")
+        self.assertEqual(data["provider_status"], "offline_nmt_ready")
 
     def test_translate_unsupported_language_code(self):
         payload = {

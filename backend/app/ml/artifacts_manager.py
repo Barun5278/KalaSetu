@@ -4,6 +4,7 @@ Handles saving, loading, metadata tracking, and validation for trained ML models
 """
 
 import json
+import threading
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional, Dict, Any, Tuple
@@ -15,6 +16,10 @@ from backend.app.ml.similarity import ProductSimilarityEngine
 
 # Default directory for persistent ML artifacts
 DEFAULT_ARTIFACTS_DIR = Path(__file__).resolve().parent / "artifacts"
+
+# Process-wide mtime-validated in-memory cache so /api/ml/* does not re-deserialize .joblib per request
+_ARTIFACTS_CACHE_LOCK = threading.Lock()
+_ARTIFACTS_CACHE: Dict[str, Tuple[Tuple[int, ...], Tuple[Any, ...]]] = {}
 
 
 class ArtifactsManager:
@@ -78,8 +83,9 @@ class ArtifactsManager:
             "cluster_count": len(cluster_manager.cluster_summaries),
             "evaluation_metrics": cluster_manager.evaluation_results,
             "disclaimer": (
-                "Verified real handicraft dataset: Cluster representations and similarity recommendations "
-                "are derived from authentic Geographical Indication (GI) and heritage craft records across recognized Indian artisan clusters."
+                "Unsupervised cluster representations and similarity recommendations are derived from 2,147 real-world Indian handicraft records "
+                "(1,818 verified from TRIFED Tribes India & KSHDC Cauvery Emporium + 329 partially verified including the 324 curated heritage seed), "
+                "with 493 entries matched against the IP India Part A GI Registry."
             ),
         }
         if extra_metadata:
@@ -88,18 +94,45 @@ class ArtifactsManager:
         with open(self.metadata_path, "w", encoding="utf-8") as f:
             json.dump(metadata, f, indent=2)
 
+        # Refresh in-memory cache immediately after saving
+        cache_key = str(self.artifacts_dir.resolve())
+        mtimes = self._artifact_mtimes()
+        with _ARTIFACTS_CACHE_LOCK:
+            _ARTIFACTS_CACHE[cache_key] = (
+                mtimes,
+                (pipeline, cluster_manager, similarity_engine, metadata),
+            )
+
         return metadata
+
+    def _artifact_mtimes(self) -> Tuple[int, ...]:
+        paths = [
+            self.metadata_path,
+            self.pipeline_path,
+            self.cluster_manager_path,
+            self.similarity_engine_path,
+        ]
+        return tuple(p.stat().st_mtime_ns for p in paths)
 
     def load_artifacts(
         self,
     ) -> Tuple[HandicraftFeaturePipeline, ClusterManager, ProductSimilarityEngine, Dict[str, Any]]:
         """
-        Loads models and metadata from disk. Raises FileNotFoundError if missing.
+        Loads models and metadata using an mtime-invalidated in-memory cache.
+        Raises FileNotFoundError if artifacts are missing.
         """
         if not self.are_artifacts_available():
             raise FileNotFoundError(
                 "Trained ML artifacts are missing. Run the training script or POST /api/ml/train first."
             )
+
+        cache_key = str(self.artifacts_dir.resolve())
+        current_mtimes = self._artifact_mtimes()
+
+        with _ARTIFACTS_CACHE_LOCK:
+            cached = _ARTIFACTS_CACHE.get(cache_key)
+            if cached and cached[0] == current_mtimes:
+                return cached[1]
 
         with open(self.metadata_path, "r", encoding="utf-8") as f:
             metadata = json.load(f)
@@ -108,7 +141,11 @@ class ArtifactsManager:
         cluster_manager: ClusterManager = joblib.load(self.cluster_manager_path)
         similarity_engine: ProductSimilarityEngine = joblib.load(self.similarity_engine_path)
 
-        return pipeline, cluster_manager, similarity_engine, metadata
+        bundle = (pipeline, cluster_manager, similarity_engine, metadata)
+        with _ARTIFACTS_CACHE_LOCK:
+            _ARTIFACTS_CACHE[cache_key] = (self._artifact_mtimes(), bundle)
+
+        return bundle
 
     def get_metadata(self) -> Optional[Dict[str, Any]]:
         """

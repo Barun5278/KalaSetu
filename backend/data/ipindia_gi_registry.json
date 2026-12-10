@@ -1,0 +1,5658 @@
+{
+  "source_name": "Intellectual Property India - Part A GI Register",
+  "source_page_url": "https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india",
+  "source_pdf_url": "https://ipindia.gov.in/storage/uploads/docs-operator/acd84122-0241-40e2-ac65-131946fb7bb4.pdf",
+  "fetched_at": "2026-12-09T15:17:59.977104+00:00",
+  "total_parsed_entries": 706,
+  "total_handicraft_gis": 408,
+  "records": [
+    {
+      "serial_no": "1 & 2",
+      "application_no": "1 & 2",
+      "gi_name": "Darjeeling Tea (word & logo)",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2004 – MARCH 2005"
+    },
+    {
+      "serial_no": "3",
+      "application_no": "4",
+      "gi_name": "Pochampalli Ikat",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2004 – MARCH 2005"
+    },
+    {
+      "serial_no": "4",
+      "application_no": "7",
+      "gi_name": "Chanderi Sarees",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2004 – MARCH 2005"
+    },
+    {
+      "serial_no": "5",
+      "application_no": "10",
+      "gi_name": "Kotpad Handloom fabric",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "6",
+      "application_no": "15",
+      "gi_name": "Kancheepuram Silk",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "7",
+      "application_no": "13 & 18",
+      "gi_name": "Mysore Agarbathi",
+      "goods": "Manufactured",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "8",
+      "application_no": "12",
+      "gi_name": "Kota Doria",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "9",
+      "application_no": "16",
+      "gi_name": "Bhavani Jamakkalam",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "10",
+      "application_no": "3",
+      "gi_name": "Aranmula Kannadi",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "11",
+      "application_no": "5",
+      "gi_name": "Salem Fabric",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "12",
+      "application_no": "8",
+      "gi_name": "Solapur Chaddar",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "13",
+      "application_no": "9",
+      "gi_name": "Solapur Terry Towel",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "14",
+      "application_no": "11",
+      "gi_name": "Mysore Silk",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "15",
+      "application_no": "19",
+      "gi_name": "Kullu Shawl",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "16",
+      "application_no": "21",
+      "gi_name": "Madurai Sungudi",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "17",
+      "application_no": "25",
+      "gi_name": "Kangra Tea",
+      "goods": "Agricultural",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "18",
+      "application_no": "33",
+      "gi_name": "Coorg Orange",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "19",
+      "application_no": "34",
+      "gi_name": "Mysore Betel leaf",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "20",
+      "application_no": "35",
+      "gi_name": "Nanjanagud Banana",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "21",
+      "application_no": "20",
+      "gi_name": "Bidriware",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "22",
+      "application_no": "23",
+      "gi_name": "Channapatna Toys & Dolls",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "23",
+      "application_no": "26",
+      "gi_name": "Coimbatore Wet Grinder",
+      "goods": "Manufactured",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "24",
+      "application_no": "24",
+      "gi_name": "Mysore Rosewood Inlay",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "25",
+      "application_no": "31",
+      "gi_name": "Kasuti Embroidery",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "26",
+      "application_no": "32",
+      "gi_name": "Mysore Traditional Paintings",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "27",
+      "application_no": "29",
+      "gi_name": "Mysore Sandalwood Oil",
+      "goods": "Manufactured",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "28",
+      "application_no": "30",
+      "gi_name": "Mysore Sandal soap",
+      "goods": "Manufactured",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "29",
+      "application_no": "28",
+      "gi_name": "Srikalahasthi Kalamkari",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "29",
+      "application_no": "22",
+      "gi_name": "Orissa Ikat",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "30",
+      "application_no": "44",
+      "gi_name": "Kondapalli Bommallu",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2005 – MARCH 2006"
+    },
+    {
+      "serial_no": "31",
+      "application_no": "37",
+      "gi_name": "Madhubani Paintings",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "32",
+      "application_no": "47",
+      "gi_name": "Thanjavur Paintings",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "33",
+      "application_no": "53",
+      "gi_name": "Silver Filigree of Karimnagar",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "34",
+      "application_no": "54",
+      "gi_name": "Alleppey Coir",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "35",
+      "application_no": "69",
+      "gi_name": "Mysore Malligae",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "36",
+      "application_no": "70",
+      "gi_name": "Udupi Malligae",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "37",
+      "application_no": "71",
+      "gi_name": "Hadagali Malligae",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "38",
+      "application_no": "55",
+      "gi_name": "Muga Silk of Assam",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "39",
+      "application_no": "65",
+      "gi_name": "Temple Jewellery of Nagercoil",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "40",
+      "application_no": "17",
+      "gi_name": "Navara Rice",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "41",
+      "application_no": "36",
+      "gi_name": "Palakkadan Matta Rice",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "42",
+      "application_no": "63",
+      "gi_name": "Thanjavur Art Plate",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "43",
+      "application_no": "76",
+      "gi_name": "Ilkal Sarees",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "44",
+      "application_no": "73",
+      "gi_name": "Applique (Khatwa) Work of Bihar",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "45",
+      "application_no": "74",
+      "gi_name": "Sujini Embroidery Work of Bihar",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "46",
+      "application_no": "75",
+      "gi_name": "Sikki Grass Products of Bihar",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "47",
+      "application_no": "49 & 56",
+      "gi_name": "Malabar Pepper",
+      "goods": "Agricultural",
+      "state": "India (Kerala, Karnataka & Tamilnadu)",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "48",
+      "application_no": "50",
+      "gi_name": "Allahabad Surkha Guava",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "49",
+      "application_no": "52",
+      "gi_name": "Nakshi Kantha",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "50",
+      "application_no": "60",
+      "gi_name": "Ganjifa Cards of Mysore",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "51",
+      "application_no": "61",
+      "gi_name": "Navalgund Durries",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "52",
+      "application_no": "62",
+      "gi_name": "Karnataka Bronzeware",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "53",
+      "application_no": "77",
+      "gi_name": "Molakalmuru Sarees",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "54",
+      "application_no": "85",
+      "gi_name": "Monsooned Malabar Arabica Coffee",
+      "goods": "Agricultural",
+      "state": "India (Karnataka & Kerala)",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "55",
+      "application_no": "114",
+      "gi_name": "Monsooned Malabar Robusta Coffee",
+      "goods": "Agricultural",
+      "state": "India (Karnataka & Kerala)",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "56",
+      "application_no": "94",
+      "gi_name": "Salem Silk known as Salem Venpattu",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "57",
+      "application_no": "93",
+      "gi_name": "Kovai Kora Cotton Sarees",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "58",
+      "application_no": "92",
+      "gi_name": "Arani Silk",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "59",
+      "application_no": "72",
+      "gi_name": "Alleppey Green Cardamom",
+      "goods": "Agricultural",
+      "state": "India (Kerala & Tamilnadu)",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "60",
+      "application_no": "78",
+      "gi_name": "Coorg Green Cardamom",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "61",
+      "application_no": "95",
+      "gi_name": "East India Leather",
+      "goods": "Manufactured",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2007 – MARCH 2008"
+    },
+    {
+      "serial_no": "62",
+      "application_no": "83",
+      "gi_name": "Bastar Dhokra",
+      "goods": "Handicraft",
+      "state": "Chattisgarh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "63",
+      "application_no": "84",
+      "gi_name": "Bastar Wooden Craft",
+      "goods": "Handicraft",
+      "state": "Chattisgarh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "64",
+      "application_no": "91",
+      "gi_name": "Nirmal Toys and Craft",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "65",
+      "application_no": "59",
+      "gi_name": "Maddalam of Palakkad",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "66",
+      "application_no": "58",
+      "gi_name": "Screw Pine Craft of Kerala",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "67",
+      "application_no": "64",
+      "gi_name": "Swamimalai Bronze Icons",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "68",
+      "application_no": "82",
+      "gi_name": "Bastar Iron Craft",
+      "goods": "Handicraft",
+      "state": "Chattisgarh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "69",
+      "application_no": "87",
+      "gi_name": "Konark Stone carving",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "70",
+      "application_no": "88",
+      "gi_name": "Orissa Pattachitra",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "71",
+      "application_no": "90",
+      "gi_name": "Machilipatnam Kalamkari",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "72",
+      "application_no": "110",
+      "gi_name": "Eathomozhy Tall Coconut",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "73",
+      "application_no": "57",
+      "gi_name": "Brass Broidered Coconut Shell Crafts of Kerala",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "74",
+      "application_no": "66",
+      "gi_name": "Blue Pottery of Jaipur",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "75",
+      "application_no": "67",
+      "gi_name": "Molela Clay Work",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "76",
+      "application_no": "68",
+      "gi_name": "Kathputlis of Rajasthan",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "77",
+      "application_no": "97",
+      "gi_name": "Leather Toys of Indore",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "78",
+      "application_no": "98",
+      "gi_name": "Bagh Prints of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "79",
+      "application_no": "100",
+      "gi_name": "Sankheda Furniture",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "80",
+      "application_no": "101",
+      "gi_name": "Agates of Cambay",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "81",
+      "application_no": "102",
+      "gi_name": "Bell Metal Ware of Datia and Tikamgarh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "82",
+      "application_no": "103",
+      "gi_name": "Kutch Embroidery",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "83",
+      "application_no": "51",
+      "gi_name": "Kani Shawl",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "84",
+      "application_no": "79",
+      "gi_name": "Chamba Rumal",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "86",
+      "application_no": "81",
+      "gi_name": "Pokkali Rice",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "87",
+      "application_no": "86 & 108",
+      "gi_name": "Pipli Applique Work",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "88",
+      "application_no": "89",
+      "gi_name": "Budithi Bell & Brass Metal Craft",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "89",
+      "application_no": "96",
+      "gi_name": "Thanjavur Doll",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "90",
+      "application_no": "104",
+      "gi_name": "Santiniketan Leather Goods",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "91",
+      "application_no": "105",
+      "gi_name": "Nirmal Furniture",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "92",
+      "application_no": "106",
+      "gi_name": "Nirmal Paintings",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "93",
+      "application_no": "107",
+      "gi_name": "Andhra Pradesh Leather Puppetry",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "94",
+      "application_no": "111",
+      "gi_name": "Malda Laxman Bhog Mango",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "95",
+      "application_no": "112",
+      "gi_name": "Malda Khirsapati (Himsagar) Mango",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "96",
+      "application_no": "113",
+      "gi_name": "Malda Fazli Mango",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "97",
+      "application_no": "46",
+      "gi_name": "Kashmir Pashmina",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "98",
+      "application_no": "48",
+      "gi_name": "Kashmir Sozani Craft",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "99",
+      "application_no": "109",
+      "gi_name": "Naga Mircha",
+      "goods": "Agricultural",
+      "state": "Nagaland",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "100",
+      "application_no": "116&117",
+      "gi_name": "Nilgiri (Orthodox)",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "101",
+      "application_no": "115 &118",
+      "gi_name": "Assam (Orthodox)",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "102",
+      "application_no": "119",
+      "gi_name": "Lucknow Chikan Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "103",
+      "application_no": "124",
+      "gi_name": "Virupakshi Hill Banana",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "104",
+      "application_no": "126",
+      "gi_name": "Sirumalai Hill Banana",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "105",
+      "application_no": "120",
+      "gi_name": "Feni",
+      "goods": "Manufactured",
+      "state": "Goa",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "106",
+      "application_no": "122",
+      "gi_name": "Uppada Jamdani Sarees",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2008 – MARCH 2009"
+    },
+    {
+      "serial_no": "108",
+      "application_no": "125",
+      "gi_name": "Mango Malihabadi Dusseheri",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "109",
+      "application_no": "128",
+      "gi_name": "Puneri Pagadi",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "110",
+      "application_no": "99",
+      "gi_name": "Banaras Brocades and Sarees",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "111",
+      "application_no": "127",
+      "gi_name": "Tangaliya Shawl",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "112",
+      "application_no": "130 & 141",
+      "gi_name": "Vazhakulam Pineapple",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "113",
+      "application_no": "131",
+      "gi_name": "Devanahalli Pomello",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "114",
+      "application_no": "132",
+      "gi_name": "Appemidi Mango",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "115",
+      "application_no": "133",
+      "gi_name": "Kamalapur Red Banana",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "116",
+      "application_no": "138",
+      "gi_name": "Santipore Saree",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "117",
+      "application_no": "144",
+      "gi_name": "Cannanore Home Furnishings",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "118",
+      "application_no": "43",
+      "gi_name": "Peruvian Pisco",
+      "goods": "Manufactured",
+      "state": "Peru",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "119",
+      "application_no": "147",
+      "gi_name": "Sanganeri Hand Block Printing",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "120",
+      "application_no": "152",
+      "gi_name": "Balaramapuram Sarees and Fine Cotton Fabrics",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2009 – MARCH 2010"
+    },
+    {
+      "serial_no": "122",
+      "application_no": "143",
+      "gi_name": "Guntur Sannam Chilli",
+      "goods": "Agricultural",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "123",
+      "application_no": "123",
+      "gi_name": "Nashik Valley Wine",
+      "goods": "Manufactured",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "124",
+      "application_no": "137",
+      "gi_name": "Gadwal Sarees",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "125",
+      "application_no": "149",
+      "gi_name": "Kinnauri Shawl",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "126",
+      "application_no": "170",
+      "gi_name": "Kasaragod Sarees",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "127",
+      "application_no": "179",
+      "gi_name": "Kuthampully Sarees",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "128",
+      "application_no": "134",
+      "gi_name": "Sandur Lambani Embroidery",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "129",
+      "application_no": "148",
+      "gi_name": "Hand Made Carpet of Bhadohi",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "130",
+      "application_no": "150 & 153",
+      "gi_name": "Paithani Sarees and Fabrics",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "131",
+      "application_no": "154",
+      "gi_name": "Mahabaleshwar Strawberry",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "133",
+      "application_no": "140",
+      "gi_name": "Champangne",
+      "goods": "Manufactured",
+      "state": "France",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "134",
+      "application_no": "146",
+      "gi_name": "Napa Valley",
+      "goods": "Manufactured",
+      "state": "United States of America",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "135",
+      "application_no": "163",
+      "gi_name": "Central Travancore Jaggery",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "136",
+      "application_no": "172",
+      "gi_name": "Champa Silk Saree And Fabrics",
+      "goods": "Handicraft",
+      "state": "Chhattisgarh",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "137",
+      "application_no": "186",
+      "gi_name": "Wayanad Jeerakasala Rice",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "138",
+      "application_no": "187",
+      "gi_name": "Wayanad Gandhakasala Rice",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "139",
+      "application_no": "191",
+      "gi_name": "Kota Doria (Logo)",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "140",
+      "application_no": "165",
+      "gi_name": "Nashik Grapes",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "141",
+      "application_no": "171",
+      "gi_name": "Surat Zari Craft",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "142",
+      "application_no": "190",
+      "gi_name": "Cheriyal Paintings",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "143",
+      "application_no": "194",
+      "gi_name": "Pembarthi Metal Craft",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "144",
+      "application_no": "6",
+      "gi_name": "Payyannur Pavithra Ring",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "145",
+      "application_no": "27",
+      "gi_name": "Phulkari",
+      "goods": "Handicraft",
+      "state": "India (Punjab, Haryana & Rajasthan)",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "146",
+      "application_no": "136",
+      "gi_name": "Khandua Saree and Fabrics",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "147",
+      "application_no": "129",
+      "gi_name": "Byadagi Chilli",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "148",
+      "application_no": "151",
+      "gi_name": "Scotch Whisky",
+      "goods": "Manufactured",
+      "state": "United Kingdom",
+      "period": "FROM APRIL 2010– MARCH 2011"
+    },
+    {
+      "serial_no": "150",
+      "application_no": "183",
+      "gi_name": "Bagru Hand Block Print",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "151",
+      "application_no": "189",
+      "gi_name": "Venkatagiri Sarees",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "152",
+      "application_no": "185",
+      "gi_name": "Gir Kesar Mango",
+      "goods": "Agricultural",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "153",
+      "application_no": "192",
+      "gi_name": "Bhalia Wheat",
+      "goods": "Agricultural",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "154",
+      "application_no": "201",
+      "gi_name": "Villianur Terracotta Works",
+      "goods": "Handicraft",
+      "state": "Pondicherry",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "155",
+      "application_no": "202",
+      "gi_name": "Tirukanur Papier Mache Craft",
+      "goods": "Handicraft",
+      "state": "Pondicherry",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "156",
+      "application_no": "230",
+      "gi_name": "Cognac",
+      "goods": "Manufactured",
+      "state": "France",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "157",
+      "application_no": "174",
+      "gi_name": "Kachchh Shawls",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "158",
+      "application_no": "199",
+      "gi_name": "Udupi Mattu Gulla Brinjal",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "159",
+      "application_no": "173",
+      "gi_name": "Baluchari Saree",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "160",
+      "application_no": "176",
+      "gi_name": "Dhaniakhali Saree",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "161",
+      "application_no": "181",
+      "gi_name": "Kashmir Paper Machie",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "162",
+      "application_no": "182",
+      "gi_name": "Kashmir Walnut Wood Carving",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "163",
+      "application_no": "203",
+      "gi_name": "Bobbili Veena",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "164",
+      "application_no": "204",
+      "gi_name": "Khatamband",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "165",
+      "application_no": "213",
+      "gi_name": "Kinhal Toys",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "166",
+      "application_no": "225",
+      "gi_name": "Chendamangalam Dhoties & Set Mundu",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "167",
+      "application_no": "226",
+      "gi_name": "Porto",
+      "goods": "Manufactured",
+      "state": "Portugal",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "168",
+      "application_no": "227",
+      "gi_name": "Douro",
+      "goods": "Manufactured",
+      "state": "Portugal",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "169",
+      "application_no": "167",
+      "gi_name": "Gopalpur Tussar Fabrics",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "170",
+      "application_no": "188",
+      "gi_name": "Siddipet Gollabama",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "171",
+      "application_no": "228",
+      "gi_name": "Ganjam Kewda Rooh",
+      "goods": "Manufactured",
+      "state": "Odisha",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "172",
+      "application_no": "229",
+      "gi_name": "Ganjam Kewda Flower",
+      "goods": "Agricultural",
+      "state": "Odisha",
+      "period": "FROM APRIL 2011 – MARCH 2012"
+    },
+    {
+      "serial_no": "173",
+      "application_no": "197",
+      "gi_name": "Maheshwar Sarees & Fabrics",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "174",
+      "application_no": "207",
+      "gi_name": "Dhalapathar Parda & Fabrics",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "175",
+      "application_no": "208",
+      "gi_name": "Sambalpuri Bandha Saree & Fabrics",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "176",
+      "application_no": "217",
+      "gi_name": "Bomkai Saree & Fabrics",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "177",
+      "application_no": "219",
+      "gi_name": "Habaspuri Saree & Fabrics",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "178",
+      "application_no": "220",
+      "gi_name": "Berhampur Patta (Phoda Kumbha) Saree & Joda",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "179",
+      "application_no": "180",
+      "gi_name": "Bhagalpur Silk",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "180",
+      "application_no": "198",
+      "gi_name": "Mangalagiri Sarees and Fabrics",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "181",
+      "application_no": "238",
+      "gi_name": "Madurai Malli",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "182",
+      "application_no": "243",
+      "gi_name": "Tequila",
+      "goods": "Manufactured",
+      "state": "Mexico",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "183",
+      "application_no": "195",
+      "gi_name": "Pattamadai Pai (\"Pattamadai Mat\")",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "184",
+      "application_no": "196",
+      "gi_name": "Nachiarkoil Kuthuvilakku (\"Nachiarkoil Lamp\")",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "185",
+      "application_no": "200",
+      "gi_name": "Chettinad Kottan",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "186",
+      "application_no": "214",
+      "gi_name": "Narayanpet Handloom Sarees",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "187",
+      "application_no": "135",
+      "gi_name": "Toda Embroidery",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "188",
+      "application_no": "209",
+      "gi_name": "Thanjavur Veenai",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "189",
+      "application_no": "211",
+      "gi_name": "Bangalore Blue Grapes",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "190",
+      "application_no": "233",
+      "gi_name": "Agra Durrie",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "191",
+      "application_no": "234",
+      "gi_name": "Farrukhabad Prints",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "192",
+      "application_no": "236",
+      "gi_name": "Lucknow Zardozi",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "193",
+      "application_no": "237",
+      "gi_name": "Banaras Brocades and Sarees (Logo)",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2012 – MARCH 2013"
+    },
+    {
+      "serial_no": "194",
+      "application_no": "205",
+      "gi_name": "Kalanamak Rice",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "195",
+      "application_no": "232",
+      "gi_name": "Patan Patola",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "196",
+      "application_no": "386",
+      "gi_name": "Orissa Pattachitra (Logo)",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "197",
+      "application_no": "387",
+      "gi_name": "Bastar Dhokra (Logo)",
+      "goods": "Handicraft",
+      "state": "Chhattisgarh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "198",
+      "application_no": "388",
+      "gi_name": "Bell Metal Ware of Datia and Tikamgarh (Logo)",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "199",
+      "application_no": "242",
+      "gi_name": "Kaipad Rice",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "200",
+      "application_no": "383",
+      "gi_name": "Kullu ShawL (Logo)",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "201",
+      "application_no": "384",
+      "gi_name": "Muga Silk of Assam (Logo)",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "202",
+      "application_no": "155",
+      "gi_name": "Firozabad Glass",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "203",
+      "application_no": "157",
+      "gi_name": "Kannauj Perfume",
+      "goods": "Manufactured",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "204",
+      "application_no": "159",
+      "gi_name": "Kanpur Saddlery",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "205",
+      "application_no": "161",
+      "gi_name": "Moradabad Metal Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "206",
+      "application_no": "184",
+      "gi_name": "Saharanpur Wood Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "207",
+      "application_no": "215",
+      "gi_name": "Dharmavaram Handloom Pattu Sarres And Paavadas",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "208",
+      "application_no": "239",
+      "gi_name": "Warli Painting",
+      "goods": "Handicraft",
+      "state": "India (Maharashtra, Gujarat, Dadara & Nagar Haveli, Daman Diu)",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "209",
+      "application_no": "240",
+      "gi_name": "Kolhapur Jaggery",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "210",
+      "application_no": "244",
+      "gi_name": "Thewa Art Work",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "211",
+      "application_no": "371",
+      "gi_name": "Shaphee Lanphee",
+      "goods": "Handicraft",
+      "state": "Manipur",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "212",
+      "application_no": "372",
+      "gi_name": "Wangkhei Phee",
+      "goods": "Handicraft",
+      "state": "Manipur",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "213",
+      "application_no": "373",
+      "gi_name": "Moirang Phee",
+      "goods": "Handicraft",
+      "state": "Manipur",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "214",
+      "application_no": "381 & 413",
+      "gi_name": "Kangra Paintings",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "215",
+      "application_no": "385",
+      "gi_name": "Nagpur Orange",
+      "goods": "Agricultural",
+      "state": "India (Maharashtra & Madhya Pradesh)",
+      "period": "FROM APRIL 2013 – MARCH 2014"
+    },
+    {
+      "serial_no": "216",
+      "application_no": "399",
+      "gi_name": "Leather Toys of Indore (Logo)",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "217",
+      "application_no": "212",
+      "gi_name": "Bangalore Rose Onion",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "218",
+      "application_no": "389",
+      "gi_name": "Meerut Scissors",
+      "goods": "Manufactured",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "219",
+      "application_no": "178",
+      "gi_name": "Khurja Pottery",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "220",
+      "application_no": "374",
+      "gi_name": "Naga Tree Tomato",
+      "goods": "Agricultural",
+      "state": "Nagaland",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "221",
+      "application_no": "375",
+      "gi_name": "Arunachal Orange",
+      "goods": "Agricultural",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "222",
+      "application_no": "376",
+      "gi_name": "Sikkim Large Cardamom",
+      "goods": "Agricultural",
+      "state": "Sikkim",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "223",
+      "application_no": "377",
+      "gi_name": "Mizo Chilli",
+      "goods": "Agricultural",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "225",
+      "application_no": "397",
+      "gi_name": "Banaras Gulabi Meenakari Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "226",
+      "application_no": "435",
+      "gi_name": "Assam Karbi Anglong Ginger",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "227",
+      "application_no": "436",
+      "gi_name": "Tripura Queen Pineapple",
+      "goods": "Agricultural",
+      "state": "Tripura",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "228",
+      "application_no": "479",
+      "gi_name": "Chengalikodan Nendran Banana",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "230",
+      "application_no": "438",
+      "gi_name": "Tezpur Litchi",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "231",
+      "application_no": "465",
+      "gi_name": "Khasi Mandarin",
+      "goods": "Agricultural",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "232",
+      "application_no": "466",
+      "gi_name": "Kachai Lemon",
+      "goods": "Agricultural",
+      "state": "Manipur",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "233",
+      "application_no": "405",
+      "gi_name": "Makrana Marble",
+      "goods": "Natural Goods",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "234",
+      "application_no": "457",
+      "gi_name": "Varanasi Wooden",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh Lacquerware & Toys",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "235",
+      "application_no": "458",
+      "gi_name": "Mirzapur Handmade Dari",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2014 – MARCH 2015"
+    },
+    {
+      "serial_no": "236",
+      "application_no": "437",
+      "gi_name": "Memong Narang",
+      "goods": "Agricultural",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "238",
+      "application_no": "145",
+      "gi_name": "Basmati",
+      "goods": "Agricultural",
+      "state": "India (Punjab / Haryana / Himachal Pradesh / Delhi / Uttarkhand / Uttar Pradesh / Jammu & Kashmir)",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "248",
+      "application_no": "470",
+      "gi_name": "Ajara Ghansal Rice",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "249",
+      "application_no": "472",
+      "gi_name": "Mangalwedha Jowar",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "250",
+      "application_no": "474",
+      "gi_name": "Sindhudurg & Ratnagiri Kokum",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "255",
+      "application_no": "476",
+      "gi_name": "Waghya Ghevada",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "256",
+      "application_no": "477",
+      "gi_name": "Navapur Tur Dal",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "257",
+      "application_no": "489",
+      "gi_name": "Vengurla Cashew",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "258",
+      "application_no": "491",
+      "gi_name": "Lasalgaon Onion",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2015 – MARCH 2016"
+    },
+    {
+      "serial_no": "262",
+      "application_no": "490",
+      "gi_name": "Sangli Raisins",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "263",
+      "application_no": "351",
+      "gi_name": "Parmigiano Reggiano",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "265",
+      "application_no": "494",
+      "gi_name": "Beed Custard Apple",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "266",
+      "application_no": "495",
+      "gi_name": "Jalna Sweet Orange",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "267",
+      "application_no": "520",
+      "gi_name": "Uttarakhand Tejpat",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "268",
+      "application_no": "471",
+      "gi_name": "Waigaon Turmeric",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "269",
+      "application_no": "500",
+      "gi_name": "Purandar Fig",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "270",
+      "application_no": "501",
+      "gi_name": "Jalgaon Bharit Brinjal",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "271",
+      "application_no": "502",
+      "gi_name": "Solapur Pomegranate",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "274",
+      "application_no": "503",
+      "gi_name": "Prosecco",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "278",
+      "application_no": "473",
+      "gi_name": "Bhiwapur Chilli",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "279",
+      "application_no": "478",
+      "gi_name": "Ambemohar Rice",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "280",
+      "application_no": "493",
+      "gi_name": "Dahanu Gholvad Chikoo",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "281",
+      "application_no": "498",
+      "gi_name": "Jalgaon Banana",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "282",
+      "application_no": "499",
+      "gi_name": "Marathwada Kesar Mango",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "287",
+      "application_no": "439",
+      "gi_name": "Joha Rice of Assam",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2016 – MARCH 2017"
+    },
+    {
+      "serial_no": "295",
+      "application_no": "241",
+      "gi_name": "Banaganapalle Mangoes",
+      "goods": "Agricultural",
+      "state": "India (Telangana & Andhra Pradesh",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "297",
+      "application_no": "531",
+      "gi_name": "Gobindobhog Rice",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "300",
+      "application_no": "530",
+      "gi_name": "Tulapanji Rice",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "305",
+      "application_no": "543",
+      "gi_name": "Nilambur Teak",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "306",
+      "application_no": "453",
+      "gi_name": "Bankura Panchmura Terracotta Craft",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "307",
+      "application_no": "519",
+      "gi_name": "Pokaran Pottery",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "308",
+      "application_no": "521",
+      "gi_name": "Adilabad Dokra",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "309",
+      "application_no": "523",
+      "gi_name": "Warangal Durries",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "310",
+      "application_no": "524",
+      "gi_name": "Allagadda Stone Carving",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "311",
+      "application_no": "551",
+      "gi_name": "Bhagalpuri Zardalu",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "312",
+      "application_no": "553",
+      "gi_name": "Katarni Rice",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "313",
+      "application_no": "554",
+      "gi_name": "Magahi Paan",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "314",
+      "application_no": "555",
+      "gi_name": "Ghazipur Wall-hanging",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "315",
+      "application_no": "556",
+      "gi_name": "Varanasi Soft Stone Jali Work",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "316",
+      "application_no": "563",
+      "gi_name": "Bengal Dokra",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "317",
+      "application_no": "564",
+      "gi_name": "Bengal Patachitra",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "318",
+      "application_no": "565",
+      "gi_name": "Purulia Chau Mask",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "319",
+      "application_no": "566",
+      "gi_name": "Wooden Mask of Kushmandi",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "320",
+      "application_no": "567",
+      "gi_name": "Madur kathi",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2017 – MARCH 2018"
+    },
+    {
+      "serial_no": "322",
+      "application_no": "558",
+      "gi_name": "Boka Chaul",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "323",
+      "application_no": "350 & 577",
+      "gi_name": "Grana Padano",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "324",
+      "application_no": "139",
+      "gi_name": "Alphonso",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "325",
+      "application_no": "380",
+      "gi_name": "RajKot Patola",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "326",
+      "application_no": "552",
+      "gi_name": "Shahi Litchi of Bihar",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "327",
+      "application_no": "496",
+      "gi_name": "Sangli Turmeric",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "328",
+      "application_no": "585",
+      "gi_name": "Pethapur Printing Blocks",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "329",
+      "application_no": "169",
+      "gi_name": "Kolhapuri Chappal",
+      "goods": "Handicraft",
+      "state": "India (Karnataka & Maharashtra)",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "331",
+      "application_no": "604",
+      "gi_name": "Coorg Arabica Coffee",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "332",
+      "application_no": "605",
+      "gi_name": "Wayanaad Robusta Coffee",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "333",
+      "application_no": "606",
+      "gi_name": "Chikmagalur Arabica Coffee",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "334",
+      "application_no": "607",
+      "gi_name": "Araku Valley Arabica Coffee",
+      "goods": "Agricultural",
+      "state": "India (Andhra Pradesh & Odisha)",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "335",
+      "application_no": "608",
+      "gi_name": "Bababudangiris Arabica Coffee",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "336",
+      "application_no": "432",
+      "gi_name": "Himachali Kala Zeera",
+      "goods": "Agricultural",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "337",
+      "application_no": "464",
+      "gi_name": "Sirsi Supari",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "338",
+      "application_no": "468",
+      "gi_name": "Himachali Chulli Oil",
+      "goods": "Manufactured",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "340",
+      "application_no": "231",
+      "gi_name": "Erode Manjal (Erode Turmeric)",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "341",
+      "application_no": "613",
+      "gi_name": "Marayoor Jaggery (Marayoor Sharkara)",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "342",
+      "application_no": "480",
+      "gi_name": "Thirubuvanam Silk Sarees",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "343",
+      "application_no": "611",
+      "gi_name": "Jeeraphool",
+      "goods": "Agricultural",
+      "state": "Chhattisgarh",
+      "period": "FROM APRIL 2018 – MARCH 2019"
+    },
+    {
+      "serial_no": "344",
+      "application_no": "610",
+      "gi_name": "Kandhamal Haladi",
+      "goods": "Agricultural",
+      "state": "Odisha",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "346",
+      "application_no": "616",
+      "gi_name": "Kodaikanal Malai Poondu",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "347",
+      "application_no": "586",
+      "gi_name": "Pawndum",
+      "goods": "Handicraft",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "348",
+      "application_no": "587",
+      "gi_name": "Ngotekherh",
+      "goods": "Handicraft",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "349",
+      "application_no": "588",
+      "gi_name": "Hmaram",
+      "goods": "Handicraft",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "351",
+      "application_no": "582",
+      "gi_name": "Tawlhlohpuan",
+      "goods": "Handicraft",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "352",
+      "application_no": "583",
+      "gi_name": "Mizo Puanchei",
+      "goods": "Handicraft",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "353",
+      "application_no": "593",
+      "gi_name": "Gulbarga Tur Dal",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "354",
+      "application_no": "641",
+      "gi_name": "Tirur Betel Leaf (Tirur Vettila)",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "355",
+      "application_no": "345",
+      "gi_name": "Irish Whiskey",
+      "goods": "Manufactured",
+      "state": "Ireland",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "356",
+      "application_no": "618",
+      "gi_name": "Khola Chilli",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "357",
+      "application_no": "625",
+      "gi_name": "Idu Mishmi Textiles",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "358",
+      "application_no": "400",
+      "gi_name": "Dindigul Locks",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "359",
+      "application_no": "422",
+      "gi_name": "Kandangi Saree",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "361",
+      "application_no": "609",
+      "gi_name": "Kaji Nemu",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "362",
+      "application_no": "572",
+      "gi_name": "Chokuwa Rice of Assam",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "364",
+      "application_no": "602",
+      "gi_name": "Chak - Hao",
+      "goods": "Agricultural",
+      "state": "India (Manipur & Nagaland)",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "365",
+      "application_no": "619",
+      "gi_name": "Gorakhpur Terracotta",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2019 – MARCH 2020"
+    },
+    {
+      "serial_no": "366",
+      "application_no": "635",
+      "gi_name": "Kashmir Saffron",
+      "goods": "Agricultural",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2020 – MARCH 2021"
+    },
+    {
+      "serial_no": "367",
+      "application_no": "423",
+      "gi_name": "Thanjavur Netti Works",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2020 – MARCH 2021"
+    },
+    {
+      "serial_no": "368",
+      "application_no": "429",
+      "gi_name": "Arumbavur Wood Carvings",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2020 – MARCH 2021"
+    },
+    {
+      "serial_no": "369",
+      "application_no": "599",
+      "gi_name": "Telia Rumal",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2020 – MARCH 2021"
+    },
+    {
+      "serial_no": "370",
+      "application_no": "658",
+      "gi_name": "Sohrai – Khovar Painting",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2020 – MARCH 2021"
+    },
+    {
+      "serial_no": "371",
+      "application_no": "621",
+      "gi_name": "Chunar Glaze Pottery",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "372",
+      "application_no": "628",
+      "gi_name": "Sojat Mehndi",
+      "goods": "Agricultural",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "373",
+      "application_no": "424",
+      "gi_name": "Karuppur Kalamkari Paintings",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "374",
+      "application_no": "431",
+      "gi_name": "Kallakurichi Wood Carving",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "375",
+      "application_no": "589",
+      "gi_name": "Bhotia Dann of Uttarakhand",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "376",
+      "application_no": "643",
+      "gi_name": "Judima",
+      "goods": "Manufactured",
+      "state": "Assam",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "377",
+      "application_no": "263",
+      "gi_name": "Chios Mastiha",
+      "goods": "Manufactured",
+      "state": "Greece",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "379",
+      "application_no": "366",
+      "gi_name": "Brunello Di Montalcino",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "380",
+      "application_no": "367",
+      "gi_name": "Lambrusco Di Sorbara",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "381",
+      "application_no": "368",
+      "gi_name": "Lambrusco Grasparossa Di Castelvetro",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "382",
+      "application_no": "663",
+      "gi_name": "Balaghat Chinnor",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "383",
+      "application_no": "660",
+      "gi_name": "Kuttiattoor Mango (Kuttiattoor Manga)",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "384",
+      "application_no": "362",
+      "gi_name": "Montepulciano D’abruzzo",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "385",
+      "application_no": "644",
+      "gi_name": "Pithora",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "386",
+      "application_no": "656",
+      "gi_name": "Manjusha Art",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "387",
+      "application_no": "642",
+      "gi_name": "Harmal Chilli",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "388",
+      "application_no": "662",
+      "gi_name": "Edayur Chilli",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "389",
+      "application_no": "648",
+      "gi_name": "Uttarakhand Aipan",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "390",
+      "application_no": "651",
+      "gi_name": "Munsyari Razma",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "391",
+      "application_no": "652",
+      "gi_name": "Uttarakhand Ringal Craft",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "392",
+      "application_no": "653",
+      "gi_name": "Uttarakhand Tamta Product",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "393",
+      "application_no": "654",
+      "gi_name": "Uttarakhand Thulma",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "394",
+      "application_no": "680",
+      "gi_name": "Myndoli Banana",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "395",
+      "application_no": "620",
+      "gi_name": "Banaras Zardozi",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "396",
+      "application_no": "622",
+      "gi_name": "Mirzapur Pital Bartan",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "397",
+      "application_no": "623",
+      "gi_name": "Banaras Wood Carving",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "398",
+      "application_no": "624",
+      "gi_name": "Banaras Hand Block Print",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "399",
+      "application_no": "650",
+      "gi_name": "Kumaon Chyura Oil",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "401",
+      "application_no": "206",
+      "gi_name": "Rataul Mango",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "402",
+      "application_no": "590",
+      "gi_name": "Tamenglong Orange",
+      "goods": "Agricultural",
+      "state": "Manipur",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "403",
+      "application_no": "614",
+      "gi_name": "Chamba Chappal",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "404",
+      "application_no": "645",
+      "gi_name": "Mau Saree",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "405",
+      "application_no": "647",
+      "gi_name": "Lahauli Knitted Socks & Gloves",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "406",
+      "application_no": "675",
+      "gi_name": "Kanniyakumari Clove",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "407",
+      "application_no": "592",
+      "gi_name": "Sirarakhong Hathei",
+      "goods": "Agricultural",
+      "state": "Manipur",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "408",
+      "application_no": "640",
+      "gi_name": "Naga Cucumber",
+      "goods": "Agricultural",
+      "state": "Nagaland",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "409",
+      "application_no": "251",
+      "gi_name": "Žatecký chmel’",
+      "goods": "Manufactured",
+      "state": "Czech Republic",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "410",
+      "application_no": "253",
+      "gi_name": "Münchener Bier",
+      "goods": "Manufactured",
+      "state": "Germany",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "411",
+      "application_no": "401",
+      "gi_name": "Mahoba Desawari Pan",
+      "goods": "Agricultural",
+      "state": "India (Uttar Pradesh and Madhya Pradesh)",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "412",
+      "application_no": "355",
+      "gi_name": "Toscano",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "413",
+      "application_no": "629 & 630",
+      "gi_name": "Mizo Ginger",
+      "goods": "Agricultural",
+      "state": "Mizoram",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "414",
+      "application_no": "636",
+      "gi_name": "Dalle Khursani",
+      "goods": "Agricultural",
+      "state": "India (Sikkim and West Bengal)",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "415",
+      "application_no": "353",
+      "gi_name": "Conegliano Valdobbiadene Prosecco",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "416",
+      "application_no": "356",
+      "gi_name": "Franciacorta",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "417",
+      "application_no": "361",
+      "gi_name": "Chianti",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "418",
+      "application_no": "262",
+      "gi_name": "Bayerisches Bier",
+      "goods": "Manufactured",
+      "state": "Germany",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "419",
+      "application_no": "344",
+      "gi_name": "Irish Cream / Irish Cream Liqueur",
+      "goods": "Manufactured",
+      "state": "Ireland",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "420",
+      "application_no": "467",
+      "gi_name": "Narasinghapettai Nagaswaram",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2021 – MARCH 2022"
+    },
+    {
+      "serial_no": "421",
+      "application_no": "696",
+      "gi_name": "Mithila Makhana",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "422",
+      "application_no": "284",
+      "gi_name": "Brandy De Jerez",
+      "goods": "Manufactured",
+      "state": "Spain",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "423",
+      "application_no": "346",
+      "gi_name": "Provolone Valpadana",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "424",
+      "application_no": "685",
+      "gi_name": "Alibag White Onion",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "425",
+      "application_no": "686",
+      "gi_name": "Attappady Aattukombu Avara",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "426",
+      "application_no": "687",
+      "gi_name": "Attappady Thuvara",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "427",
+      "application_no": "736",
+      "gi_name": "Onattukara Ellu",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "428",
+      "application_no": "749",
+      "gi_name": "Kanthalloor Vattavada Veluthulli",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "429",
+      "application_no": "752",
+      "gi_name": "Kodungallur Pottuvellari",
+      "goods": "Agricultural",
+      "state": "Kerala",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "430",
+      "application_no": "706",
+      "gi_name": "Tandur Redgram",
+      "goods": "Agricultural",
+      "state": "Telangana",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "431",
+      "application_no": "729",
+      "gi_name": "Ladakh Raktsey Karpo Apricot",
+      "goods": "Agricultural",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "432",
+      "application_no": "594",
+      "gi_name": "Gamosa of Assam",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "433",
+      "application_no": "250",
+      "gi_name": "Českobudějovické Pivo",
+      "goods": "Manufactured",
+      "state": "Czech Republic",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "434",
+      "application_no": "354",
+      "gi_name": "Vino Nobile Di Montepulciano",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "435",
+      "application_no": "669",
+      "gi_name": "Nagri Dubraj",
+      "goods": "Agricultural",
+      "state": "Chhattisgarh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "437",
+      "application_no": "707",
+      "gi_name": "Rewa Sunderja Mango",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "438",
+      "application_no": "699",
+      "gi_name": "Sharbati Gehu",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "439",
+      "application_no": "701",
+      "gi_name": "Gond Painting of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "440",
+      "application_no": "715",
+      "gi_name": "Adamchini Chawal",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "441",
+      "application_no": "720",
+      "gi_name": "Ramnathapuram Mundu Chilli",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "442",
+      "application_no": "788",
+      "gi_name": "Vellore Spiny Brinjal",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "443",
+      "application_no": "428",
+      "gi_name": "Myladi Stone Carvings",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "446",
+      "application_no": "561",
+      "gi_name": "Manamadurai Pottery",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "447",
+      "application_no": "574",
+      "gi_name": "Thaikkal Rattan Craft",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "448",
+      "application_no": "664",
+      "gi_name": "Aligarh Tala",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "449",
+      "application_no": "665",
+      "gi_name": "Bakhira Brassware",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "450",
+      "application_no": "666",
+      "gi_name": "Banda Shazar Patthar craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "451",
+      "application_no": "667",
+      "gi_name": "Nagina Wood Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "452",
+      "application_no": "668",
+      "gi_name": "Pratapgarh Aonla",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "454",
+      "application_no": "689",
+      "gi_name": "Chilean Pisco",
+      "goods": "Manufactured",
+      "state": "Chile",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "455",
+      "application_no": "694",
+      "gi_name": "Mata ni Pachhedi",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "456",
+      "application_no": "697",
+      "gi_name": "Wrought Iron Crafts of Dindori",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "457",
+      "application_no": "700",
+      "gi_name": "Ujjain Batik Print",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "458",
+      "application_no": "708",
+      "gi_name": "Gwalior Handmade Carpet",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "459",
+      "application_no": "709",
+      "gi_name": "Waraseoni Handloom Saree & Fabrics",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "460",
+      "application_no": "710",
+      "gi_name": "Jabalpur Stone Craft",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "462",
+      "application_no": "716",
+      "gi_name": "Banaras Langda Aam (Mango)",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "463",
+      "application_no": "717",
+      "gi_name": "Ramnagar Bhanta (Brinjal)",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "464",
+      "application_no": "719",
+      "gi_name": "Authoor Vetrilai",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "466",
+      "application_no": "726",
+      "gi_name": "Pashmina Wool of Ladakh",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "467",
+      "application_no": "730",
+      "gi_name": "Banaras Pan (Betel Leaf)",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "468",
+      "application_no": "734",
+      "gi_name": "Cumbum Panneer Thratchai",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "469",
+      "application_no": "745",
+      "gi_name": "Indi Limbe",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "470",
+      "application_no": "755",
+      "gi_name": "Basohli Painting",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir (UT)",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "471",
+      "application_no": "766",
+      "gi_name": "Negamam Cotton Saree",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "472",
+      "application_no": "771",
+      "gi_name": "Ladakh Shingskos (Wood Carving)",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "473",
+      "application_no": "789",
+      "gi_name": "Sholavandan Vetrilai",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "475",
+      "application_no": "843",
+      "gi_name": "Kari Ishad Mango",
+      "goods": "Agricultural",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2022 – MARCH 2023"
+    },
+    {
+      "serial_no": "476",
+      "application_no": "671",
+      "gi_name": "Mahoba Gaura Patthar Hastashlip",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "477",
+      "application_no": "673",
+      "gi_name": "Mainpuri Tarkashi",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "478",
+      "application_no": "674",
+      "gi_name": "Sambhal Horn Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "479",
+      "application_no": "670",
+      "gi_name": "Amroha Dholak",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "480",
+      "application_no": "731",
+      "gi_name": "Baghpat Home Furnishings",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "481",
+      "application_no": "732",
+      "gi_name": "Barabanki Handloom Product",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "482",
+      "application_no": "733",
+      "gi_name": "Kalpi Handmade Paper",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "484",
+      "application_no": "727",
+      "gi_name": "Ladakh Seabuckthorn",
+      "goods": "Agricultural",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "485",
+      "application_no": "688",
+      "gi_name": "Bhandara Chinoor Rice",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "486",
+      "application_no": "698",
+      "gi_name": "Jaderi Namakatti",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "487",
+      "application_no": "721",
+      "gi_name": "Agra Leather Footwear",
+      "goods": "Manufactured",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "488",
+      "application_no": "748",
+      "gi_name": "Nathdwara Pichhwai Painting",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "489",
+      "application_no": "757",
+      "gi_name": "Kanyakumari Matti Banana",
+      "goods": "Agricultural",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "490",
+      "application_no": "758",
+      "gi_name": "Mushqbudji Rice",
+      "goods": "Agricultural",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "491",
+      "application_no": "762",
+      "gi_name": "Chedibutta Saree",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "492",
+      "application_no": "763",
+      "gi_name": "Agsechi Vayingim (Agassaim Brinjal)",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "493",
+      "application_no": "765",
+      "gi_name": "Rajouri Chikri Wood Craft",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "494",
+      "application_no": "790",
+      "gi_name": "Sat Shiro Bheno (Sat Shirancho Bhendo)",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "495",
+      "application_no": "801",
+      "gi_name": "Marcha Rice",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "496",
+      "application_no": "722",
+      "gi_name": "Jalesar Dhatu Shilp (Metal Craft)",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "497",
+      "application_no": "728",
+      "gi_name": "Goa Mankurad Mango",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "499",
+      "application_no": "747",
+      "gi_name": "Udaipur Koftgari Metal Craft",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "500",
+      "application_no": "750",
+      "gi_name": "Bikaner Kashidakari Craft",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "501",
+      "application_no": "751",
+      "gi_name": "Jodhpur Bandhej Craft",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "502",
+      "application_no": "753",
+      "gi_name": "Bikaner Usta Kala Craft",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "503",
+      "application_no": "768",
+      "gi_name": "Bhaderwah Rajmash",
+      "goods": "Agricultural",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "506",
+      "application_no": "714",
+      "gi_name": "Goa Cashew (Kaju Or Caju)",
+      "goods": "Agricultural",
+      "state": "Goa",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "507",
+      "application_no": "775",
+      "gi_name": "Basohli Pashmina Woolen Products",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "509",
+      "application_no": "803",
+      "gi_name": "Arunachal Pradesh Khaw Tai” (Khamti Rice)",
+      "goods": "Agricultural",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "512",
+      "application_no": "810",
+      "gi_name": "Arunachal Pradesh Tangsa Textile Product",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "513",
+      "application_no": "829",
+      "gi_name": "Uttarakhand Berinag Tea",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "514",
+      "application_no": "832",
+      "gi_name": "Uttarakhand Bichhu Buti (Nettle) Fabrics",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "515",
+      "application_no": "835",
+      "gi_name": "Uttarakhand Mandua",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "516",
+      "application_no": "841",
+      "gi_name": "Uttarakhand Jhangora",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "517",
+      "application_no": "844",
+      "gi_name": "Uttarakhand Gahat",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "518",
+      "application_no": "852",
+      "gi_name": "Uttarakhand Lal Chawal (Red Rice)",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "519",
+      "application_no": "856",
+      "gi_name": "Uttarakhand Kala Bhat",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "520",
+      "application_no": "860",
+      "gi_name": "Uttarakhand Malta Fruit",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "521",
+      "application_no": "863",
+      "gi_name": "Uttarakhand Chaulai (Ramdana)",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "522",
+      "application_no": "864",
+      "gi_name": "Almora Lakhori Mirchi",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "524",
+      "application_no": "867",
+      "gi_name": "Uttarakhand Pahari Toor Dal",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "525",
+      "application_no": "873",
+      "gi_name": "Nainital Mombatti (Candle)",
+      "goods": "Manufactured",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "526",
+      "application_no": "874",
+      "gi_name": "Rangwali Pichhoda of Kumaon",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "527",
+      "application_no": "905",
+      "gi_name": "Ramnagar Nainital Litchi",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "528",
+      "application_no": "907",
+      "gi_name": "Ramgarh Nainital Aadu (Peach)",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "529",
+      "application_no": "918",
+      "gi_name": "Chamoli Wooden Ramman Mask",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "530",
+      "application_no": "919",
+      "gi_name": "Uttarakhand Likhai (Wood Carving)",
+      "goods": "Handicraft",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "532",
+      "application_no": "702",
+      "gi_name": "Tangail Saree of Bengal",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "533",
+      "application_no": "703",
+      "gi_name": "Garad Saree",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "534",
+      "application_no": "704",
+      "gi_name": "Korial saree",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "537",
+      "application_no": "739",
+      "gi_name": "Nayagarh Kanteimundi Brinjal",
+      "goods": "Agricultural",
+      "state": "Odisha",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "538",
+      "application_no": "743",
+      "gi_name": "Kalonunia Rice",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "539",
+      "application_no": "761",
+      "gi_name": "Kachchhi Kharek",
+      "goods": "Agricultural",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "541",
+      "application_no": "773",
+      "gi_name": "Kapadaganda: Dungaria Kondh Embroidery Shawl",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "542",
+      "application_no": "774",
+      "gi_name": "Ramban Anardana",
+      "goods": "Agricultural",
+      "state": "Jammu and Kashmir",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "543",
+      "application_no": "814",
+      "gi_name": "Koraput Kalajeera Rice",
+      "goods": "Agricultural",
+      "state": "Odisha",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "544",
+      "application_no": "848",
+      "gi_name": "Arunachal Pradesh Handmade Carpet",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "545",
+      "application_no": "849",
+      "gi_name": "Arunachal Pradesh Wancho Wooden Craft",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "546",
+      "application_no": "855",
+      "gi_name": "Arunachal Pradesh Adi Kekir (Ginger)",
+      "goods": "Agricultural",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "547",
+      "application_no": "871",
+      "gi_name": "Painting of Lanjia Saura (IDITAL), Odisha",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "548",
+      "application_no": "812",
+      "gi_name": "Sawantwadi Ganjifa Cards",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "549",
+      "application_no": "808",
+      "gi_name": "Arunachal Pradesh Apatani Textile",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "550",
+      "application_no": "811",
+      "gi_name": "Arunachal Pradesh Monpa Textile",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "551",
+      "application_no": "854",
+      "gi_name": "Arunachal Pradesh Nyishi Textile",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "552",
+      "application_no": "861",
+      "gi_name": "Arunachal Pradesh Monpa Handmade Paper",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "553",
+      "application_no": "934",
+      "gi_name": "Arunachal Pradesh Adi Textile",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "554",
+      "application_no": "935",
+      "gi_name": "Arunachal Pradesh Singpho Phalap (Singpho Tea)",
+      "goods": "Agricultural",
+      "state": "India (Arunachal Pradesh and Assam)",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "555",
+      "application_no": "938",
+      "gi_name": "Arunachal Pradesh Galo Textile",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "556",
+      "application_no": "1004",
+      "gi_name": "Arunachal Pradesh Adi Apong",
+      "goods": "Manufactured",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "557",
+      "application_no": "1056",
+      "gi_name": "Arunachal Pradesh Dao (Sword)",
+      "goods": "Manufactured",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "558",
+      "application_no": "1068",
+      "gi_name": "Arunachal Pradesh Angnyat Millet",
+      "goods": "Agricultural",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "559",
+      "application_no": "1069",
+      "gi_name": "Arunachal Pradesh Marua Apo (Marua Millet Beverage)",
+      "goods": "Manufactured",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "560",
+      "application_no": "1070",
+      "gi_name": "Arunachal Pradesh Tai Khamti Textile",
+      "goods": "Handicraft",
+      "state": "Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "563",
+      "application_no": "358",
+      "gi_name": "Barolo",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "564",
+      "application_no": "676",
+      "gi_name": "Banglar Muslin",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "565",
+      "application_no": "713",
+      "gi_name": "Narasapur Crochet Lace Products",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "566",
+      "application_no": "718",
+      "gi_name": "Kutch Rogan Craft",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "567",
+      "application_no": "767",
+      "gi_name": "Cuttack Rupa Tarakasi (Silver Filigree)",
+      "goods": "Handicraft",
+      "state": "Odisha",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "568",
+      "application_no": "813",
+      "gi_name": "Ratlam Riyawan Lahsun (Garlic)",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "569",
+      "application_no": "893",
+      "gi_name": "Tripura Risa Textile",
+      "goods": "Handicraft",
+      "state": "Tripura",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "570",
+      "application_no": "917",
+      "gi_name": "Hyderabad Lac Bangles",
+      "goods": "Handicraft",
+      "state": "Telangana",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "571",
+      "application_no": "939",
+      "gi_name": "Majuli Mask of Assam",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "572",
+      "application_no": "940",
+      "gi_name": "Assam Majuli Manuscript Painting",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "574",
+      "application_no": "677",
+      "gi_name": "Patchwork of Rampur",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "575",
+      "application_no": "741",
+      "gi_name": "Lakadong Turmeric",
+      "goods": "Agricultural",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "576",
+      "application_no": "756",
+      "gi_name": "Kutch Bandhani",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "577",
+      "application_no": "785",
+      "gi_name": "Vasmat Haldi (Turmeric)",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "578",
+      "application_no": "786",
+      "gi_name": "Nandurbar Amchur",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "579",
+      "application_no": "787",
+      "gi_name": "Nandurbar Mirchi",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "580",
+      "application_no": "791",
+      "gi_name": "Miraj Tanpura",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "581",
+      "application_no": "792",
+      "gi_name": "Hupari Silver Craft",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "582",
+      "application_no": "793",
+      "gi_name": "Miraj Sitar",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "583",
+      "application_no": "806",
+      "gi_name": "Sawantwadi Wooden Craft",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "584",
+      "application_no": "818",
+      "gi_name": "Mathura Sanjhi Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "585",
+      "application_no": "819",
+      "gi_name": "Bundelkhand Kathiya Gehu (Wheat)",
+      "goods": "Agricultural",
+      "state": "India Uttar Pradesh and Madhya Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "586",
+      "application_no": "822",
+      "gi_name": "Banaras Tabla",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "587",
+      "application_no": "823",
+      "gi_name": "Banaras Lal Bharwamirch",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "588",
+      "application_no": "824",
+      "gi_name": "Pilibhit Bansuri",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "589",
+      "application_no": "825",
+      "gi_name": "Panchincholi Tamarind",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "590",
+      "application_no": "826",
+      "gi_name": "Borsuri Tur Dal",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "591",
+      "application_no": "827",
+      "gi_name": "Kasti Coriander",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "592",
+      "application_no": "833",
+      "gi_name": "Chiraigaon Karonda of Varanasi",
+      "goods": "Agricultural",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "593",
+      "application_no": "838",
+      "gi_name": "Gharchola Craft of Gujarat",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "595",
+      "application_no": "899",
+      "gi_name": "Badlapur Jamun",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "596",
+      "application_no": "924",
+      "gi_name": "Banaras Shehnai",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "597",
+      "application_no": "930",
+      "gi_name": "Sambhal Bone Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "598",
+      "application_no": "933",
+      "gi_name": "Moonj Craft of Uttar Pradesh",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "599",
+      "application_no": "936",
+      "gi_name": "Chitrakoot Wooden Craft & Toys",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "600",
+      "application_no": "947",
+      "gi_name": "Bahadoli Jamun",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "601",
+      "application_no": "949",
+      "gi_name": "Pen Ganesh Idol",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "603",
+      "application_no": "952",
+      "gi_name": "Kavdi Maal of Tuljapur",
+      "goods": "Handicraft",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "604",
+      "application_no": "953",
+      "gi_name": "Dagdi Jowar of Jalna",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "605",
+      "application_no": "959",
+      "gi_name": "Bodo Dokhona",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "606",
+      "application_no": "960",
+      "gi_name": "Bodo Eri Silk",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "607",
+      "application_no": "961",
+      "gi_name": "Bodo Jwmgra",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "608",
+      "application_no": "962",
+      "gi_name": "Bodo Gamsa",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "609",
+      "application_no": "963",
+      "gi_name": "Bodo Keradapini",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "610",
+      "application_no": "965",
+      "gi_name": "Bodo Thorkha",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "611",
+      "application_no": "971",
+      "gi_name": "Bodo Gongar Dunjia",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "612",
+      "application_no": "972",
+      "gi_name": "Bodo Kham",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "613",
+      "application_no": "973",
+      "gi_name": "Bodo Serja",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "614",
+      "application_no": "974",
+      "gi_name": "Bodo Sifung",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "615",
+      "application_no": "975",
+      "gi_name": "Bodo Khardwi",
+      "goods": "Agricultural",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "616",
+      "application_no": "977",
+      "gi_name": "Bodo Gongona",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "617",
+      "application_no": "978",
+      "gi_name": "Bodo Jotha",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "618",
+      "application_no": "979",
+      "gi_name": "Assam Jaapi",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "619",
+      "application_no": "980",
+      "gi_name": "Assam Asharikandi Terracotta Craft",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "620",
+      "application_no": "997",
+      "gi_name": "Gujarat Suf Embroidery",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "623",
+      "application_no": "1001",
+      "gi_name": "Assam Mishing Handloom Products",
+      "goods": "Handicraft",
+      "state": "India Assam and Arunachal Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "624",
+      "application_no": "1002",
+      "gi_name": "Assam Bihu Dhol",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "625",
+      "application_no": "1003",
+      "gi_name": "Assam Pani Meteka Craft",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "626",
+      "application_no": "1013",
+      "gi_name": "Sarthebari Metal Craft",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "627",
+      "application_no": "1033",
+      "gi_name": "Banaras Mural Painting",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "628",
+      "application_no": "1063",
+      "gi_name": "Ahmedabad Sodagari Block Print",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "629",
+      "application_no": "1064",
+      "gi_name": "Surat Sadeli Craft",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "630",
+      "application_no": "1071",
+      "gi_name": "Tripura Pachra-Rignai",
+      "goods": "Handicraft",
+      "state": "Tripura Textile",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "632",
+      "application_no": "1090",
+      "gi_name": "Bharuch Sujani Weaving",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "633",
+      "application_no": "1094",
+      "gi_name": "Meghalaya Garo Textile",
+      "goods": "Handicraft",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "634",
+      "application_no": "1095",
+      "gi_name": "Meghalaya Lyrnai Pottery",
+      "goods": "Handicraft",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "635",
+      "application_no": "1096",
+      "gi_name": "Meghalaya Chubitchi",
+      "goods": "Manufactured",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2023 – MARCH 2024"
+    },
+    {
+      "serial_no": "636",
+      "application_no": "994",
+      "gi_name": "Nihonshu / Japanese Sake",
+      "goods": "Manufactured",
+      "state": "Japan",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "637",
+      "application_no": "820",
+      "gi_name": "Pilkhuwa Hand Block Print Textile",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "638",
+      "application_no": "923",
+      "gi_name": "Banaras Metal Casting Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "639",
+      "application_no": "926",
+      "gi_name": "Bareilly Cane & Bamboo Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "640",
+      "application_no": "928",
+      "gi_name": "Tharu Embroidery of Uttar Pradesh",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "641",
+      "application_no": "929",
+      "gi_name": "Bareilly Zari Zardoji",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "643",
+      "application_no": "1050",
+      "gi_name": "Kutch Ajrakh",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "644",
+      "application_no": "958",
+      "gi_name": "Bodo Aronai",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "648",
+      "application_no": "968",
+      "gi_name": "Bodo Jou Gwran",
+      "goods": "Manufactured",
+      "state": "Assam",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "649",
+      "application_no": "969",
+      "gi_name": "Bodo Jou Gishi",
+      "goods": "Manufactured",
+      "state": "Assam",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "650",
+      "application_no": "970",
+      "gi_name": "Bodo Maibra Jou Bidwi",
+      "goods": "Manufactured",
+      "state": "Assam",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "652",
+      "application_no": "998",
+      "gi_name": "Nicobari Canoe - Hodi Craft of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "653",
+      "application_no": "1054",
+      "gi_name": "Nicobari Mat (Chatrai / Hileuoi) of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "654",
+      "application_no": "1055",
+      "gi_name": "Andaman Karen Musley Rice",
+      "goods": "Agricultural",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "655",
+      "application_no": "1057",
+      "gi_name": "Nicobari Tavi-i-Ngaich (Virgin Coconut Oil) of Andaman & Nicobar",
+      "goods": "Manufactured",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "656",
+      "application_no": "1059",
+      "gi_name": "Nguat–Kuk’–‘Khawtha’ Coconut of Andaman & Nicobar",
+      "goods": "Agricultural",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "657",
+      "application_no": "1060",
+      "gi_name": "Padauk Wood Craft of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "658",
+      "application_no": "1061",
+      "gi_name": "Nicobari Hut of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "state": "Andaman and Nicobar Islands",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "659",
+      "application_no": "661",
+      "gi_name": "Agra Stone Inlay Work",
+      "goods": "Handicraft",
+      "state": "Uttar Predesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "660",
+      "application_no": "678",
+      "gi_name": "Bareilly Terracotta",
+      "goods": "Handicraft",
+      "state": "Uttar Predesh",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "662",
+      "application_no": "754",
+      "gi_name": "Vilachery Clay Toys",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "664",
+      "application_no": "858",
+      "gi_name": "Axomiya Gohona (Assamese Jewellery)",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "666",
+      "application_no": "986",
+      "gi_name": "Patteda Anchu Saree & Fabrics",
+      "goods": "Handicraft",
+      "state": "Karnataka",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "669",
+      "application_no": "1112",
+      "gi_name": "Meghalaya Ryndia Textile",
+      "goods": "Handicraft",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "670",
+      "application_no": "1113",
+      "gi_name": "Meghalaya Khasi Handloom Products",
+      "goods": "Handicraft",
+      "state": "Meghalaya",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "673",
+      "application_no": "868",
+      "gi_name": "Kashmir Namda",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "674",
+      "application_no": "869",
+      "gi_name": "Kashmir Wagguv",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "675",
+      "application_no": "870",
+      "gi_name": "Shikara",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "676",
+      "application_no": "902",
+      "gi_name": "Gabba",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "677",
+      "application_no": "903",
+      "gi_name": "Kashmir Willow Bat",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "678",
+      "application_no": "921",
+      "gi_name": "Malda Nistari Silk Yarn",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "683",
+      "application_no": "1046",
+      "gi_name": "Kashmir Chain Stitch",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "684",
+      "application_no": "1047",
+      "gi_name": "Kashmir Crewel",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "685",
+      "application_no": "1048",
+      "gi_name": "Kashmir Tweed",
+      "goods": "Handicraft",
+      "state": "Jammu & Kashmir",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "687",
+      "application_no": "348",
+      "gi_name": "Aceto Balsamico di Modena",
+      "goods": "Manufactured",
+      "state": "Italy",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "688",
+      "application_no": "816",
+      "gi_name": "Thovalai Maanika Maalai",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "695",
+      "application_no": "927",
+      "gi_name": "Kannadippaya (Bamboo Mat)",
+      "goods": "Handicraft",
+      "state": "Kerala",
+      "period": "FROM APRIL 2024 – MARCH 2025"
+    },
+    {
+      "serial_no": "698",
+      "application_no": "896",
+      "gi_name": "Sikkim Lepcha Tungbuk",
+      "goods": "Manufactured",
+      "state": "Sikkim",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "699",
+      "application_no": "900",
+      "gi_name": "Sikkim Lepcha Pumtong Pulit (Flute)",
+      "goods": "Manufactured",
+      "state": "Sikkim",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "700",
+      "application_no": "1049",
+      "gi_name": "Ponduru Khadi",
+      "goods": "Handicraft",
+      "state": "Andhra Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "702",
+      "application_no": "1388",
+      "gi_name": "Surat Cut Diamond",
+      "goods": "Manufactured",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "704",
+      "application_no": "1097",
+      "gi_name": "Panna Diamond",
+      "goods": "Manufactured",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "705",
+      "application_no": "1147",
+      "gi_name": "Mathura Zari Poshak",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "706",
+      "application_no": "1219",
+      "gi_name": "Meerut Bugle",
+      "goods": "Manufactured",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "710",
+      "application_no": "770",
+      "gi_name": "Ambasamudram Choppu Saman (Wooden Toys)",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "711",
+      "application_no": "857",
+      "gi_name": "Woraiyur Cotton Saree",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "712",
+      "application_no": "880",
+      "gi_name": "Namakkal Maakkal Paattirangal",
+      "goods": "Handicraft",
+      "state": "Tamil Nadu",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "715",
+      "application_no": "1427",
+      "gi_name": "Chhatarpur Furniture",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "716",
+      "application_no": "1361",
+      "gi_name": "Khajuraho Stone Craft of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "717",
+      "application_no": "1362",
+      "gi_name": "Betul Bharewa Metal Craft",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "718",
+      "application_no": "1365",
+      "gi_name": "Gwalior Papier Mache Craft",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "719",
+      "application_no": "1367",
+      "gi_name": "Gwalior Stone Craft",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "725",
+      "application_no": "795",
+      "gi_name": "Clay Doll of Krishnanagar",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "726",
+      "application_no": "846",
+      "gi_name": "Natungram Wooden Doll",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "727",
+      "application_no": "865",
+      "gi_name": "Santiniketan Batik Textile",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "728",
+      "application_no": "875",
+      "gi_name": "Kolkatti Jewellery",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "730",
+      "application_no": "877",
+      "gi_name": "Begampur Cotton Handloom Saree",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "731",
+      "application_no": "890",
+      "gi_name": "Nalanda Bawanbuti Saree and Fabrics",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "732",
+      "application_no": "891",
+      "gi_name": "Gaya Pattharkatti Stone Craft",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "733",
+      "application_no": "901",
+      "gi_name": "Cooch Behar Shitalpati",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "734",
+      "application_no": "908",
+      "gi_name": "Shantiniketan Ektara",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "735",
+      "application_no": "932",
+      "gi_name": "Bengal Sabai Crafts",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "738",
+      "application_no": "991",
+      "gi_name": "Bengal Singing Bowl",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "739",
+      "application_no": "992",
+      "gi_name": "Ashapur Brinjal",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "740",
+      "application_no": "1017",
+      "gi_name": "Bankura Conch Shell",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "742",
+      "application_no": "1019",
+      "gi_name": "Bishnupur Dashavatar Tash",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "743",
+      "application_no": "1021",
+      "gi_name": "Kanakchur Popped Rice",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "744",
+      "application_no": "1023",
+      "gi_name": "Sholapith Crafts of Bengal",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "745",
+      "application_no": "1024",
+      "gi_name": "Khagra Brass & Bell Metals",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "746",
+      "application_no": "1034",
+      "gi_name": "Bankura Brass & Bell Metals",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "747",
+      "application_no": "1039",
+      "gi_name": "Banglar Nolen Gur",
+      "goods": "Agricultural",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "748",
+      "application_no": "1044",
+      "gi_name": "Murshidabad Silk",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "749",
+      "application_no": "1107",
+      "gi_name": "Balagarh Boat",
+      "goods": "Handicraft",
+      "state": "West Bengal",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "750",
+      "application_no": "1198",
+      "gi_name": "Tripura Sarinda",
+      "goods": "Handicraft",
+      "state": "Tripura",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "751",
+      "application_no": "1297",
+      "gi_name": "Ladakh Likir Pottery",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "752",
+      "application_no": "1311",
+      "gi_name": "Assamese Bihu Pepa",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "753",
+      "application_no": "1312",
+      "gi_name": "Karbi Anglong Handloom Products",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "754",
+      "application_no": "1313",
+      "gi_name": "Assam Ba Shilp (Bamboo Craft)",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "755",
+      "application_no": "1314",
+      "gi_name": "Assam Deori Handloom Products",
+      "goods": "Handicraft",
+      "state": "Assam",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "756",
+      "application_no": "1554",
+      "gi_name": "Bhojpur Pidhiya Painting",
+      "goods": "Agricultural",
+      "state": "Bihar",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "757",
+      "application_no": "684",
+      "gi_name": "Spiti Chharma (Seabuckthorn)",
+      "goods": "Agricultural",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "758",
+      "application_no": "744",
+      "gi_name": "Salooni Safed Makka",
+      "goods": "Agricultural",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "759",
+      "application_no": "862",
+      "gi_name": "Chamba Metal Craft",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "760",
+      "application_no": "888",
+      "gi_name": "Bhagaiya Saree And Fabrics",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "761",
+      "application_no": "889",
+      "gi_name": "Kuchai Silk Saree and Fabrics",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "762",
+      "application_no": "931",
+      "gi_name": "Sirmouri Loiya",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "763",
+      "application_no": "985",
+      "gi_name": "Kinnauri Topi (Tepang)",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "765",
+      "application_no": "1074",
+      "gi_name": "Kinnauri Apple",
+      "goods": "Agricultural",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "766",
+      "application_no": "1075",
+      "gi_name": "Kinnauri Jewellery",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "767",
+      "application_no": "1101",
+      "gi_name": "Sirsa Kinnow",
+      "goods": "Agricultural",
+      "state": "Haryana",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "768",
+      "application_no": "1138",
+      "gi_name": "Aligarh Metal Statue Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "769",
+      "application_no": "1139",
+      "gi_name": "Mathura Kanthi Mala Craft",
+      "goods": "Handicraft",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "771",
+      "application_no": "1191",
+      "gi_name": "Chhattisgarh Bamboo Flute",
+      "goods": "Handicraft",
+      "state": "Chhattisgarh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "772",
+      "application_no": "1238",
+      "gi_name": "Aligarh Dastagi – Hastagi Product",
+      "goods": "Manufactured",
+      "state": "Uttar Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "773",
+      "application_no": "1243",
+      "gi_name": "Jharkhand Dokra Craft",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "774",
+      "application_no": "1244",
+      "gi_name": "Dumka Chadar Badoni Puppets",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "775",
+      "application_no": "1250",
+      "gi_name": "Munda Jewellery of Jharkhand",
+      "goods": "Manufactured",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "776",
+      "application_no": "1251",
+      "gi_name": "Jharkhand Bamboo Crafts",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "777",
+      "application_no": "1257",
+      "gi_name": "Jharkhand Tussar Silk Sarees & Fabrics",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "778",
+      "application_no": "1281",
+      "gi_name": "Ladakh Challi Textiles",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "779",
+      "application_no": "1282",
+      "gi_name": "Ladakh Thigma",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "780",
+      "application_no": "1298",
+      "gi_name": "Ladakh Painting",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "781",
+      "application_no": "1300",
+      "gi_name": "Pabu of Ladakh",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "782",
+      "application_no": "1320",
+      "gi_name": "Jharkhand Jadupatua Paintings",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "783",
+      "application_no": "1321",
+      "gi_name": "Jharkhand Panchi Parhan, Panchi Saree and Fabrics",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "784",
+      "application_no": "1326",
+      "gi_name": "Jharkhand Benam",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "785",
+      "application_no": "1385",
+      "gi_name": "Ladakh Nambu Textile",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "786",
+      "application_no": "1386",
+      "gi_name": "Ladakh Pashmina Textile",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "787",
+      "application_no": "1513",
+      "gi_name": "Himachal Ransingha (Musical Instrument)",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "788",
+      "application_no": "1514",
+      "gi_name": "Himachal Wood Carving Craft",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "789",
+      "application_no": "735",
+      "gi_name": "Mojari Craft of Jodhpur (Rajasthan)",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "790",
+      "application_no": "944",
+      "gi_name": "Renuka Mata Tambul",
+      "goods": "Agricultural",
+      "state": "Maharashtra",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "792",
+      "application_no": "989",
+      "gi_name": "Mahakaushal Chhatriya Rice",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "793",
+      "application_no": "1014",
+      "gi_name": "Sitahi Kutki",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "794",
+      "application_no": "1015",
+      "gi_name": "Nagdaman Kutki",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "795",
+      "application_no": "1016",
+      "gi_name": "Baigani Arhar",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "796",
+      "application_no": "1148",
+      "gi_name": "Ratlam Sailana Balam Kakadi",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "797",
+      "application_no": "1149",
+      "gi_name": "Malwa Garadu",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "798",
+      "application_no": "1150",
+      "gi_name": "Seoni Sitafal (Fruit)",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "799",
+      "application_no": "1151",
+      "gi_name": "Jabalpur Singhara (Water Chestnut)",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "800",
+      "application_no": "1165",
+      "gi_name": "Jabalpur Matar (Pea)",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "801",
+      "application_no": "1166",
+      "gi_name": "Khargone Lal Mirch",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "802",
+      "application_no": "1167",
+      "gi_name": "Malwai Aloo",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "803",
+      "application_no": "1169",
+      "gi_name": "Mandu Ki Khursani Imali",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "804",
+      "application_no": "1171",
+      "gi_name": "Betul Gajariya Aam",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "805",
+      "application_no": "1172",
+      "gi_name": "Narsinghpur Bramhan Ghat Bhata (Brinjal)",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "806",
+      "application_no": "1173",
+      "gi_name": "Burhanpur Kela",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "807",
+      "application_no": "1174",
+      "gi_name": "Narsinghpur Gud",
+      "goods": "Agricultural",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "808",
+      "application_no": "1194",
+      "gi_name": "Jasdan Patari Craft",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "809",
+      "application_no": "1225",
+      "gi_name": "Rajasthan Ravan Hattha",
+      "goods": "Handicraft",
+      "state": "Rajasthan",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "810",
+      "application_no": "1266",
+      "gi_name": "Mashru Saree & Fabrics of Patan",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "811",
+      "application_no": "1279",
+      "gi_name": "Banaskantha Applique Work",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "812",
+      "application_no": "1280",
+      "gi_name": "Saurashtra Moti Bharat Kam (Bead Work)",
+      "goods": "Handicraft",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "813",
+      "application_no": "1289",
+      "gi_name": "Unjha Jeera",
+      "goods": "Agricultural",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "814",
+      "application_no": "1290",
+      "gi_name": "Unjha Fennel",
+      "goods": "Agricultural",
+      "state": "Gujarat",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "815",
+      "application_no": "1296",
+      "gi_name": "Ladakh Chilling Metal Craft",
+      "goods": "Handicraft",
+      "state": "Ladakh (UT)",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "816",
+      "application_no": "1363",
+      "gi_name": "Khajuraho Metal Craft",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "817",
+      "application_no": "1364",
+      "gi_name": "Malwa Painting",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "818",
+      "application_no": "1366",
+      "gi_name": "Sarangpur Handloom Saree and Fabrics of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "819",
+      "application_no": "1368",
+      "gi_name": "Bhopali Batua & Zari Craft",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "820",
+      "application_no": "1418",
+      "gi_name": "Himachal Gudma",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "821",
+      "application_no": "1419",
+      "gi_name": "Himachal Lingchay",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "822",
+      "application_no": "1520",
+      "gi_name": "Himachal Handmade Galicha (carpet)",
+      "goods": "Handicraft",
+      "state": "Himachal Pradesh",
+      "period": "FROM APRIL 2025 – MARCH 2026"
+    },
+    {
+      "serial_no": "823",
+      "application_no": "281",
+      "gi_name": "Rioja",
+      "goods": "Manufactured",
+      "state": "Spain",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "824",
+      "application_no": "286",
+      "gi_name": "Cava",
+      "goods": "Manufactured",
+      "state": "Spain",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "825",
+      "application_no": "287",
+      "gi_name": "Valencia",
+      "goods": "Manufactured",
+      "state": "Spain",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "826",
+      "application_no": "288",
+      "gi_name": "Somontano",
+      "goods": "Manufactured",
+      "state": "Spain",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "827",
+      "application_no": "321",
+      "gi_name": "Côtes de Provence",
+      "goods": "Manufactured",
+      "state": "France",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "828",
+      "application_no": "1009",
+      "gi_name": "Mukhuata (Wooden Mask) of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "829",
+      "application_no": "1011",
+      "gi_name": "Pot Mala and Galshan Mala of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "830",
+      "application_no": "1105",
+      "gi_name": "Budhni Lacquer Ware Toys of Madhya Pradesh",
+      "goods": "Handicraft",
+      "state": "Madhya Pradesh",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "831",
+      "application_no": "1327",
+      "gi_name": "Darbhanga Terracotta & Pottery Craft",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "832",
+      "application_no": "1346",
+      "gi_name": "Patna Kalam Painting",
+      "goods": "Handicraft",
+      "state": "Bihar",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "833",
+      "application_no": "777",
+      "gi_name": "Mandar of Jharkhand",
+      "goods": "Handicraft",
+      "state": "Jharkhand",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    },
+    {
+      "serial_no": "834",
+      "application_no": "1082",
+      "gi_name": "Timru de Uttarakhand",
+      "goods": "Agricultural",
+      "state": "Uttarakhand",
+      "period": "FROM APRIL 2026 – MARCH 2027"
+    }
+  ]
+}

@@ -14,7 +14,8 @@ import { Colors, Gradients } from '../theme/colors';
 import { Product, SimilarProduct } from '../types';
 import { apiService } from '../services/api';
 import { useCart } from '../context/CartContext';
-import { getProductGalleryAngles, getArtisanAvatar, getProductImage } from '../data/craftImages';
+import { getProductGalleryAngles, getArtisanAvatar, getProductImage, selectSemanticImages } from '../data/craftImages';
+import { CraftImage } from '../components/CraftImage';
 import { TiltCard } from '../components/motion/TiltCard';
 import { MagneticButton } from '../components/motion/MagneticButton';
 import { InteractiveHotspot } from '../components/motion/InteractiveHotspot';
@@ -49,12 +50,53 @@ export const ProductDetailScreen: React.FC<ProductDetailScreenProps> = ({
 
   const [similarProducts, setSimilarProducts] = useState<SimilarProduct[]>([]);
   const [loadingSimilar, setLoadingSimilar] = useState<boolean>(true);
+  const [storyLang, setStoryLang] = useState<string>('original');
+  const [translatedStoryMap, setTranslatedStoryMap] = useState<Record<string, string>>({});
+  const [translatingStory, setTranslatingStory] = useState<boolean>(false);
+  const [translateHint, setTranslateHint] = useState<string | null>(null);
 
   useEffect(() => {
     setActiveAngleIdx(0);
     setQuantity(1);
+    setStoryLang('original');
+    setTranslatedStoryMap({});
+    setTranslateHint(null);
     loadSimilar();
   }, [product.id]);
+
+  const handleTranslateStory = async (langCode: string) => {
+    setTranslateHint(null);
+    if (langCode === 'original') {
+      setStoryLang('original');
+      return;
+    }
+    if (translatedStoryMap[langCode]) {
+      setStoryLang(langCode);
+      return;
+    }
+    setTranslatingStory(true);
+    try {
+      const res = await apiService.translateCatalogText(
+        product.description,
+        'auto',
+        langCode,
+        [product.name, product.location]
+      );
+      if (res.translated_text) {
+        setTranslatedStoryMap((prev) => ({ ...prev, [langCode]: res.translated_text! }));
+        setStoryLang(langCode);
+        setTranslateHint(
+          `${res.cached ? 'Cached' : 'Offline NMT'} · ${res.engine || 'marianmt'}`
+        );
+      } else {
+        setTranslateHint(res.message);
+      }
+    } catch (err: any) {
+      setTranslateHint(err?.message || 'Offline translation unavailable.');
+    } finally {
+      setTranslatingStory(false);
+    }
+  };
 
   const loadSimilar = async () => {
     setLoadingSimilar(true);
@@ -116,8 +158,9 @@ export const ProductDetailScreen: React.FC<ProductDetailScreenProps> = ({
               activeOpacity={0.95}
               onPress={() => setLightboxIdx(activeAngleIdx)}
             >
-              <Image
+              <CraftImage
                 source={activeAngle.source}
+                fallbackSource={selectSemanticImages(product)[activeAngleIdx % 4]}
                 style={styles.mainImage}
                 resizeMode="cover"
               />
@@ -319,7 +362,61 @@ export const ProductDetailScreen: React.FC<ProductDetailScreenProps> = ({
             <View style={styles.tabBody}>
               {activeTab === 'story' && (
                 <View>
-                  <Text style={styles.storyCopy}>{product.description}</Text>
+                  <Text style={styles.storyCopy}>
+                    {storyLang === 'original'
+                      ? product.description
+                      : translatedStoryMap[storyLang] || product.description}
+                  </Text>
+
+                  {/* Offline Neural Translation Bar (Zero API Keys) */}
+                  <View style={{ marginTop: 14, marginBottom: 14, paddingTop: 12, borderTopWidth: 1, borderTopColor: Colors.border }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
+                      <Text style={{ fontSize: 10, fontFamily: 'monospace', fontWeight: '800', color: Colors.textMuted, letterSpacing: 1 }}>
+                        READ IN REGIONAL LANGUAGE (OFFLINE NMT)
+                      </Text>
+                      {translatingStory && <ActivityIndicator size="small" color={Colors.purpleDeep} />}
+                    </View>
+                    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+                      {[
+                        { code: 'original', label: 'Original' },
+                        { code: 'hi', label: 'हिन्दी' },
+                        { code: 'bn', label: 'বাংলা' },
+                        { code: 'ta', label: 'தமிழ்' },
+                        { code: 'te', label: 'తెలుగు' },
+                        { code: 'gu', label: 'ગુજરાતી' },
+                        { code: 'or', label: 'ଓଡ଼ିଆ' },
+                        { code: 'kn', label: 'ಕನ್ನಡ' },
+                        { code: 'ur', label: 'اردو' },
+                      ].map((opt) => {
+                        const active = storyLang === opt.code;
+                        return (
+                          <TouchableOpacity
+                            key={opt.code}
+                            disabled={translatingStory}
+                            onPress={() => handleTranslateStory(opt.code)}
+                            style={{
+                              paddingHorizontal: 10,
+                              paddingVertical: 5,
+                              borderRadius: 999,
+                              borderWidth: 1,
+                              borderColor: active ? Colors.purpleDeep : Colors.border,
+                              backgroundColor: active ? Colors.surfaceLight : '#FFFFFF',
+                            }}
+                          >
+                            <Text style={{ fontSize: 11, fontWeight: active ? '800' : '600', color: active ? Colors.purpleDeep : Colors.textSecondary }}>
+                              {opt.label}
+                            </Text>
+                          </TouchableOpacity>
+                        );
+                      })}
+                    </View>
+                    {translateHint && (
+                      <Text style={{ fontSize: 10, fontFamily: 'monospace', color: Colors.emeraldDeep, marginTop: 6 }}>
+                        {translateHint}
+                      </Text>
+                    )}
+                  </View>
+
                   <View style={styles.kvGrid}>
                     <View style={styles.kvBox}>
                       <Text style={styles.kvLabel}>CLUSTER ORIGIN</Text>

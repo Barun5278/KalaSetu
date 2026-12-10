@@ -80,6 +80,7 @@ def load_real_dataset_from_csv():
                     location=row["location"],
                     language=row["language"],
                     tags=clean_tags,
+                    image_path=(row.get("image_path") or "").strip() or None,
                     is_synthetic=False,
                 )
                 db.add(product)

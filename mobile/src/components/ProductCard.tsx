@@ -10,7 +10,8 @@ import {
 import { Product } from '../types';
 import { Colors, CategoryGradients } from '../theme/colors';
 import { useCart } from '../context/CartContext';
-import { getProductImage } from '../data/craftImages';
+import { getProductImage, selectSemanticImages } from '../data/craftImages';
+import { CraftImage } from './CraftImage';
 import { TiltCard } from './motion/TiltCard';
 
 interface ProductCardProps {
@@ -56,8 +57,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({
       >
         {/* Large Editorial Image Frame */}
         <View style={[styles.imageFrame, compact && styles.imageFrameCompact]}>
-          <Image
+          <CraftImage
             source={getProductImage(product)}
+            fallbackSource={selectSemanticImages(product)[0]}
             style={[styles.cardImage, Platform.OS === 'web' ? ({ className: 'hover-zoom-img' } as any) : {}]}
             resizeMode="cover"
           />

@@ -12,7 +12,8 @@ import {
 import { Colors } from '../theme/colors';
 import { Product } from '../types';
 import { useCart } from '../context/CartContext';
-import { getProductImage } from '../data/craftImages';
+import { getProductImage, selectSemanticImages } from '../data/craftImages';
+import { CraftImage } from './CraftImage';
 import { MagneticButton } from './motion/MagneticButton';
 import { InteractiveHotspot } from './motion/InteractiveHotspot';
 
@@ -59,8 +60,9 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({
           <ScrollView showsVerticalScrollIndicator={false}>
             {/* Visual Header Box with Genuine Photography */}
             <View style={styles.visualBox}>
-              <Image
+              <CraftImage
                 source={getProductImage(product)}
+                fallbackSource={selectSemanticImages(product)[0]}
                 style={styles.modalHeroImage}
                 resizeMode="cover"
               />

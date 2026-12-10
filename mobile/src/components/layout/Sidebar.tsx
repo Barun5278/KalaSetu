@@ -43,8 +43,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
   onSelectTab,
   isCollapsed = false,
   onToggleCollapse,
-  productCount = 324,
-  artisanCount = 27,
+  productCount = 2147,
+  artisanCount = 50,
 }) => {
   const navItems: Array<{
     tab: NavTab;
@@ -54,14 +54,14 @@ export const Sidebar: React.FC<SidebarProps> = ({
     section: 'STOREFRONT' | 'WORKSPACE & STUDIO' | 'SYSTEM';
   }> = [
     { tab: 'home', label: 'Back to Storefront', icon: '🏛️', section: 'STOREFRONT' },
-    { tab: 'catalog', label: 'Shop Crafts', icon: '🛍️', badge: `${productCount}`, section: 'STOREFRONT' },
+    { tab: 'catalog', label: 'Shop Crafts', icon: '🛍️', badge: `${productCount.toLocaleString()}`, section: 'STOREFRONT' },
     { tab: 'categories', label: 'Categories', icon: '🪷', badge: '9', section: 'STOREFRONT' },
     { tab: 'gallery', label: 'Craft Gallery', icon: '🖼️', badge: 'NEW', section: 'STOREFRONT' },
     { tab: 'artisans', label: 'Artisan Guilds', icon: '🧵', badge: `${artisanCount}`, section: 'STOREFRONT' },
 
     { tab: 'dashboard', label: 'Role Hub & Orders', icon: '👤', section: 'WORKSPACE & STUDIO' },
     { tab: 'cataloging', label: 'Smart Studio', icon: '✨', badge: 'SELLER', section: 'WORKSPACE & STUDIO' },
-    { tab: 'ml', label: 'ML Intelligence Lab', icon: '🔮', badge: 'k=8', section: 'WORKSPACE & STUDIO' },
+    { tab: 'ml', label: 'ML Intelligence Lab', icon: '🔮', badge: 'k=12', section: 'WORKSPACE & STUDIO' },
 
     { tab: 'settings', label: 'Diagnostics & QA', icon: '⚙️', section: 'SYSTEM' },
   ];

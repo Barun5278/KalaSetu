@@ -71,20 +71,45 @@ class DescriptionGenerateResponse(BaseModel):
 
 
 # ============================================================================
-# Multilingual Translation Schemas
+# Multilingual Translation Schemas (Offline NMT — Zero API Key)
 # ============================================================================
 
 class TranslationRequest(BaseModel):
-    text: str = Field(..., min_length=1, max_length=3000, description="Text to translate")
-    source_language: str = Field(..., min_length=2, max_length=30, description="Source language code (e.g. 'en', 'hi')")
-    target_language: str = Field(..., min_length=2, max_length=30, description="Target language code (e.g. 'hi', 'bn', 'ta')")
+    text: str = Field(..., min_length=1, max_length=4000, description="Text to translate")
+    source_language: str = Field("auto", min_length=2, max_length=30, description="Source language code or 'auto' for automatic detection")
+    target_language: str = Field(..., min_length=2, max_length=30, description="Target language code (e.g. 'hi', 'bn', 'ta', 'te', 'gu', 'or', 'as', 'kn', 'ur', 'en')")
+    preserve_terms: Optional[List[str]] = Field(None, description="Optional product names or terminology to keep untranslated")
 
 
 class TranslationResponse(BaseModel):
+    original_text: Optional[str] = None
     translated_text: Optional[str] = None
     source_language: str
+    detected_source_language: Optional[str] = None
     target_language: str
-    provider_status: str = Field(..., description="'configured' if translated, or 'provider_unavailable'")
+    provider_status: str = Field(..., description="'offline_nmt_ready', 'configured', 'unsupported_language', or 'model_unavailable'")
+    engine: Optional[str] = None
+    cached: bool = False
+    latency_ms: Optional[float] = None
+    message: str
+
+
+class BatchTranslationItem(BaseModel):
+    key: str = Field(..., min_length=1, max_length=120)
+    text: str = Field(..., min_length=1, max_length=2000)
+
+
+class BatchTranslationRequest(BaseModel):
+    items: List[BatchTranslationItem] = Field(..., min_length=1, max_length=60)
+    source_language: str = Field("auto", min_length=2, max_length=30)
+    target_language: str = Field(..., min_length=2, max_length=30)
+
+
+class BatchTranslationResponse(BaseModel):
+    target_language: str
+    translations: Dict[str, str]
+    provider_status: str
+    cached_hits: int
     message: str
 
 

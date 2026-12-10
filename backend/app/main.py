@@ -11,10 +11,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from backend.app.config import settings
-from backend.app.database import engine, Base
+from backend.app.database import engine, Base, SessionLocal
 # Import models to ensure they are registered with Base metadata before table creation
 import backend.app.models
-from backend.app.routers import artisans, products, ml, cataloging
+from backend.app.routers import artisans, products, ml, cataloging, profiles
+from backend.app.routers.profiles import ensure_seeded_profiles
 
 
 @asynccontextmanager
@@ -25,6 +26,11 @@ async def lifespan(app: FastAPI):
     """
     # Create missing tables in SQLite database (idempotent, safe for existing tables)
     Base.metadata.create_all(bind=engine)
+    db = SessionLocal()
+    try:
+        ensure_seeded_profiles(db)
+    finally:
+        db.close()
     yield
 
 
@@ -59,6 +65,7 @@ app.include_router(artisans.router)
 app.include_router(products.router)
 app.include_router(ml.router)
 app.include_router(cataloging.router)
+app.include_router(profiles.router)
 
 
 @app.get("/", tags=["General"])

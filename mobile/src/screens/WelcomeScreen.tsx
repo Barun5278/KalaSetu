@@ -62,7 +62,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
         </Text>
 
         <Text style={styles.heroSubtitle}>
-          An AI-driven market linkage and smart cataloging ecosystem connecting 27 certified Indian artisan guilds directly with global conscious collectors with 100% transparent fair-trade economics.
+          An AI-driven market linkage and smart cataloging ecosystem connecting 50 artisan guilds & cooperatives across 2,147 real Indian crafts with transparent provenance.
         </Text>
 
         {/* Interactive Persona / Role Selection */}
@@ -84,7 +84,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
               </View>
               <Text style={styles.roleTitle}>Connoisseur & Buyer</Text>
               <Text style={styles.roleDesc}>
-                Browse 324 certified GI masterworks across 9 craft sectors with direct cooperative shipping.
+                Browse 2,147 real Indian handicrafts across 9 craft sectors with 493 GI-verified pieces.
               </Text>
               {selectedRole === 'buyer' && (
                 <View style={styles.activeCheckPill}>
@@ -130,7 +130,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
               </View>
               <Text style={styles.roleTitle}>ML & Craft Researcher</Text>
               <Text style={styles.roleDesc}>
-                Inspect unsupervised K-Means (k=8) cluster centroids, silhouette diagnostics, and TF-IDF vectors.
+                Inspect unsupervised K-Means (k=12) cluster centroids, silhouette diagnostics, and TF-IDF vectors.
               </Text>
               {selectedRole === 'researcher' && (
                 <View style={styles.activeCheckPill}>
@@ -144,22 +144,22 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
         {/* Real Metrics Pill Strip */}
         <View style={styles.metricsStrip}>
           <View style={styles.metricItem}>
-            <Text style={styles.metricVal}>324</Text>
-            <Text style={styles.metricLabel}>Real GI Crafts</Text>
+            <Text style={styles.metricVal}>2,147</Text>
+            <Text style={styles.metricLabel}>Real Craft Records</Text>
           </View>
           <View style={styles.metricDivider} />
           <View style={styles.metricItem}>
-            <Text style={styles.metricVal}>27</Text>
-            <Text style={styles.metricLabel}>Certified Guilds</Text>
+            <Text style={styles.metricVal}>50</Text>
+            <Text style={styles.metricLabel}>Guilds & Collectives</Text>
           </View>
           <View style={styles.metricDivider} />
           <View style={styles.metricItem}>
-            <Text style={styles.metricVal}>100%</Text>
-            <Text style={styles.metricLabel}>Direct Surplus</Text>
+            <Text style={styles.metricVal}>493</Text>
+            <Text style={styles.metricLabel}>GI-Verified Works</Text>
           </View>
           <View style={styles.metricDivider} />
           <View style={styles.metricItem}>
-            <Text style={styles.metricVal}>k=8</Text>
+            <Text style={styles.metricVal}>k=12</Text>
             <Text style={styles.metricLabel}>Trained Clusters</Text>
           </View>
         </View>

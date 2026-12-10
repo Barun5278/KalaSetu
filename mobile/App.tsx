@@ -48,8 +48,8 @@ function MainAppContent() {
   const [catalogInitialSearch, setCatalogInitialSearch] = useState<string>('');
   const [isDemo, setIsDemo] = useState(isDemoModeActive());
   const [backendHealthy, setBackendHealthy] = useState(true);
-  const [productCount, setProductCount] = useState<number>(324);
-  const [artisanCount, setArtisanCount] = useState<number>(27);
+  const [productCount, setProductCount] = useState<number>(2147);
+  const [artisanCount, setArtisanCount] = useState<number>(50);
 
   useEffect(() => {
     injectWebStyles();
@@ -58,12 +58,14 @@ function MainAppContent() {
 
   const checkHealthAndStats = async () => {
     try {
-      const [health, arts] = await Promise.all([
+      const [health, arts, paged] = await Promise.all([
         apiService.checkBackendHealth().catch(() => null),
         apiService.getArtisans().catch(() => []),
+        apiService.getPaginatedProducts({ page: 1, page_size: 1 }).catch(() => null),
       ]);
       setBackendHealthy(Boolean(health && (health.status === 'ok' || health.status === 'healthy')));
       if (arts && arts.length > 0) setArtisanCount(arts.length);
+      if (paged && typeof paged.total === 'number' && paged.total > 0) setProductCount(paged.total);
     } catch {
       setBackendHealthy(false);
     }
@@ -306,6 +308,7 @@ const styles = StyleSheet.create({
   },
   screenContainer: {
     flex: 1,
+    minHeight: 0,
     backgroundColor: Colors.background,
   },
   bottomNav: {

@@ -117,7 +117,7 @@ const CATEGORY_DEFAULT_SETS: Record<string, ImageSourcePropType[]> = {
   ],
 };
 
-function selectSemanticImages(product: Product): ImageSourcePropType[] {
+export function selectSemanticImages(product: Product): ImageSourcePropType[] {
   const haystack = `${product.name} ${product.material} ${product.location} ${product.tags || ''}`.toLowerCase();
 
   // Handloom specifics

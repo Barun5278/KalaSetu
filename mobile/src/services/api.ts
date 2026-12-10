@@ -20,7 +20,11 @@ import {
   ImageEnhanceResult,
   CatalogDraftResult,
   TranslationResult,
+  BatchTranslationResult,
   PriceSuggestionResult,
+  PublicProfileCard,
+  PrivateProfileData,
+  AuthSessionResponse,
 } from '../types';
 import {
   DEMO_PRODUCTS,
@@ -173,6 +177,9 @@ class ApiService {
     if (params?.location) {
       queryParts.push(`location=${encodeURIComponent(params.location)}`);
     }
+    if (params?.search && params.search.trim()) {
+      queryParts.push(`search=${encodeURIComponent(params.search.trim())}`);
+    }
 
     const url = `${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PRODUCTS}?${queryParts.join('&')}`;
     const response = await this.fetchWithTimeout(url);
@@ -182,21 +189,7 @@ class ApiService {
     }
 
     const data: PaginatedProducts = await response.json();
-    let items = data.items || [];
-
-    // Client-side text refinement if search term provided
-    if (params?.search && params.search.trim()) {
-      const q = params.search.trim().toLowerCase();
-      items = items.filter(
-        p =>
-          p.name.toLowerCase().includes(q) ||
-          p.description.toLowerCase().includes(q) ||
-          p.material.toLowerCase().includes(q) ||
-          p.tags.some(t => t.toLowerCase().includes(q))
-      );
-    }
-
-    return items;
+    return data.items || [];
   }
 
   /**
@@ -415,7 +408,7 @@ class ApiService {
   async getMLStatus(): Promise<{ status: string; artifacts_available: boolean; sample_count?: number; selected_k?: number }> {
     if (this.useDemo) {
       await this.delay(50);
-      return { status: 'trained', artifacts_available: true, sample_count: 324, selected_k: 6 };
+      return { status: 'trained', artifacts_available: true, sample_count: 2147, selected_k: 12 };
     }
 
     const response = await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.ML_STATUS}`);
@@ -648,42 +641,191 @@ class ApiService {
   }
 
   /**
-   * Translate text between supported regional languages
+   * Translate text offline between supported regional languages (Zero API Keys)
    */
   async translateCatalogText(
     text: string,
-    sourceLanguage: string,
-    targetLanguage: string
+    sourceLanguage: string = 'auto',
+    targetLanguage: string = 'hi',
+    preserveTerms?: string[]
   ): Promise<TranslationResult> {
     if (this.useDemo) {
       await this.delay(80);
       return {
+        original_text: text,
         translated_text: null,
         source_language: sourceLanguage,
         target_language: targetLanguage,
-        provider_status: 'provider_unavailable',
-        message: 'Demo mode: External translation provider requires GEMINI_API_KEY in live backend.',
+        provider_status: 'model_unavailable',
+        message: 'Demo snapshot mode active: Switch to Live FastAPI mode to run local MarianMT offline translation.',
       };
     }
 
-    const response = await this.fetchWithTimeout(
-      `${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.CATALOGING_TRANSLATE}`,
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          text,
-          source_language: sourceLanguage,
-          target_language: targetLanguage,
-        }),
-      }
-    );
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 30000);
+    let response: Response;
+    try {
+      response = await fetch(
+        `${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.CATALOGING_TRANSLATE}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            text,
+            source_language: sourceLanguage || 'auto',
+            target_language: targetLanguage,
+            preserve_terms: preserveTerms,
+          }),
+          signal: controller.signal,
+        }
+      );
+      clearTimeout(timeoutId);
+    } catch (error: any) {
+      clearTimeout(timeoutId);
+      throw new Error(
+        error?.name === 'AbortError'
+          ? 'Offline translation model initialization timed out; please retry once warm.'
+          : `Network connection error: Unable to reach backend at ${API_CONFIG.BASE_URL}.`
+      );
+    }
 
     if (!response.ok) {
       await this.handleHttpError(response);
     }
 
     return response.json();
+  }
+
+  async translateBatch(
+    items: Array<{ key: string; text: string }>,
+    targetLanguage: string,
+    sourceLanguage: string = 'en'
+  ): Promise<BatchTranslationResult> {
+    const response = await this.fetchWithTimeout(
+      `${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.CATALOGING_TRANSLATE_BATCH}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          items,
+          source_language: sourceLanguage,
+          target_language: targetLanguage,
+        }),
+      }
+    );
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  // =========================================================================
+  // Persistent Multi-Profile Authentication & Workspace State
+  // =========================================================================
+
+  async getPublicProfiles(): Promise<PublicProfileCard[]> {
+    const response = await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES}`);
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  async registerProfile(payload: {
+    name: string;
+    email: string;
+    password: string;
+    role: 'buyer' | 'artisan' | 'archivist';
+    city: string;
+    preferred_language?: string;
+  }): Promise<AuthSessionResponse> {
+    const response = await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_REGISTER}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  async loginProfile(email: string, password: string): Promise<AuthSessionResponse> {
+    const response = await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_LOGIN}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email, password }),
+    });
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  async unlockDemoProfile(profileId: number): Promise<AuthSessionResponse> {
+    const response = await this.fetchWithTimeout(
+      `${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_DEMO_UNLOCK(profileId)}`,
+      { method: 'POST' }
+    );
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  async getActiveProfile(token: string): Promise<PrivateProfileData> {
+    const response = await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_ME}`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  async updateProfileState(
+    token: string,
+    payload: {
+      name?: string;
+      city?: string;
+      preferred_language?: string;
+      wishlist_ids?: number[];
+      cart_items?: any[];
+      orders?: any[];
+    }
+  ): Promise<PrivateProfileData> {
+    const response = await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_ME_STATE}`, {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${token}`,
+      },
+      body: JSON.stringify(payload),
+    });
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
+    return response.json();
+  }
+
+  async logoutProfile(token: string): Promise<void> {
+    await this.fetchWithTimeout(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_LOGOUT}`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}` },
+    }).catch(() => {});
+  }
+
+  async deleteProfile(profileId: number, token: string): Promise<void> {
+    const response = await this.fetchWithTimeout(
+      `${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.PROFILES_DELETE(profileId)}`,
+      {
+        method: 'DELETE',
+        headers: { Authorization: `Bearer ${token}` },
+      }
+    );
+    if (!response.ok) {
+      await this.handleHttpError(response);
+    }
   }
 
   /**

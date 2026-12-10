@@ -64,6 +64,12 @@ export const DashboardLayout: React.FC<DashboardLayoutProps> = ({
     setDrawerOpen(false);
     if (Platform.OS === 'web' && typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      // Also reset inner RNW ScrollView containers back to top
+      if (typeof document !== 'undefined') {
+        document.querySelectorAll<HTMLElement>('.r-overflowY-1rnoaur').forEach((el) => {
+          if (el.scrollTop > 0) el.scrollTop = 0;
+        });
+      }
     }
   };
 
@@ -152,16 +158,18 @@ const styles = StyleSheet.create({
     flexDirection: 'column',
     backgroundColor: Colors.background,
     ...(Platform.OS === 'web'
-      ? ({ minHeight: '100vh' } as any)
+      ? ({ height: '100%', overflow: 'hidden' } as any)
       : { height: '100%' }),
   },
   workspaceRow: {
     flex: 1,
+    minHeight: 0,
     flexDirection: 'row',
     backgroundColor: Colors.background,
   },
   contentBody: {
     flex: 1,
+    minHeight: 0,
     backgroundColor: Colors.background,
   },
   mobileOverlay: {

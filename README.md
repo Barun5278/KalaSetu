@@ -11,9 +11,9 @@ Phase 7 hardens the entire application across security, configuration, error bou
 1. **Configurable CORS Allowlist**: Replaced insecure wildcard CORS with an environment-driven allowlist supporting Metro/Expo web (`localhost:8081`), Expo development tools (`19006`), Android emulator (`10.0.2.2`), and local development hosts.
 2. **Environment & Secrets Management**: Added `.env.example` template with clean placeholders; verified real secrets and media uploads are gitignored.
 3. **File Security & Path Traversal Prevention**: Strict rejection of path traversal sequences (`..`) and disallowed extensions with HTTP 400 Bad Request; graceful error handling on corrupt image files.
-4. **Comprehensive Automated Testing**: 75 total automated tests across 6 suites (19 Phase 7 tests, 18 Phase 6 tests, 9 Phase 3 ML tests, 10 Phase 2 CRUD tests, 4 Phase 1 foundation tests, 15 live integration tests) passing with 100% success rate.
-5. **Academic Documentation & Demo Guide**: Complete evaluation report in [`docs/PHASE7_FINAL_QA_REPORT.md`](docs/PHASE7_FINAL_QA_REPORT.md) and beginner-friendly PowerShell demonstration script in [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md).
-6. **Zero Data Loss Guarantee**: All 324 original products and 27 artisans in `backend/artisan_market.db` and the 4 trained ML artifacts remain completely preserved.
+4. **Comprehensive Automated Testing & Verification**: Backend pytest suite (`test_phase7.py`, `test_phase6.py`, `test_phase3.py`, `test_phase2.py`, `test_endpoints.py`, `test_platform_upgrades.py` — 62+ passing tests), live integration script (`verify_integration.js`), TypeScript typecheck (`0` errors), and dataset integrity validation (`0` unverified rows, `0` duplicate product identities).
+5. **Academic Documentation & Demo Guide**: Complete evaluation report in [`docs/PHASE7_FINAL_QA_REPORT.md`](docs/PHASE7_FINAL_QA_REPORT.md), provenance & GI matching docs in [`docs/DATASET_SOURCES.md`](docs/DATASET_SOURCES.md), and demonstration walkthrough in [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md).
+6. **Verified Provenance & Data Expansion Guarantee**: Expanded from the original **324** curated heritage products and **27** guilds (`PARTIALLY_VERIFIED`) to **2,147** unique real-world handicraft records (**1,818** independently `VERIFIED` + **329** `PARTIALLY_VERIFIED`, **0** `UNVERIFIED`) and **50** producer guilds/cooperatives in `backend/artisan_market.db`, with **493** entries matched against **408** Handicraft GI entries from the official IP India Part A GI Register, and `k = 12` K-Means + TF-IDF ML artifacts cached in memory.
 
 ---
 
@@ -24,7 +24,7 @@ Int396 project/
 ├── .gitignore                   # Ignores venvs, pycache, SQLite (*.db), uploads, ML artifacts, node_modules
 ├── README.md                    # Project documentation, setup guide, and API reference
 ├── backend/                     # Python FastAPI Backend
-│   ├── artisan_market.db        # Persistent SQLite database (324 products, 27 artisans)
+│   ├── artisan_market.db        # Persistent SQLite database (2,147 real products, 50 guilds/cooperatives)
 │   ├── requirements.txt         # Dependencies (FastAPI, SQLAlchemy, scikit-learn, Pillow, python-multipart)
 │   ├── uploads/                 # Product media storage (gitignored)
 │   │   └── products/            # Uploaded & enhanced craft photographs

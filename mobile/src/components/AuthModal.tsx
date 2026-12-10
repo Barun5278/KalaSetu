@@ -8,6 +8,7 @@ import {
   StyleSheet,
   Platform,
   ScrollView,
+  ActivityIndicator,
 } from 'react-native';
 import { Colors, Gradients } from '../theme/colors';
 import { useCart, UserRole } from '../context/CartContext';
@@ -16,9 +17,14 @@ import { MagneticButton } from './motion/MagneticButton';
 export const AuthModal: React.FC = () => {
   const {
     user,
+    profiles,
+    unlockedProfileIds,
+    profileSwitching,
+    switchProfile,
     loginUser,
     registerUser,
     logoutUser,
+    deleteProfile,
     switchRole,
     isAuthModalOpen,
     setIsAuthModalOpen,
@@ -31,25 +37,47 @@ export const AuthModal: React.FC = () => {
   const [password, setPassword] = useState('');
   const [selectedRole, setSelectedRole] = useState<UserRole>(user.role);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [submitting, setSubmitting] = useState(false);
 
   if (!isAuthModalOpen) return null;
 
-  const handleSubmit = () => {
+  const handleSubmit = async () => {
     setErrorMsg(null);
     if (!email.trim() || !email.includes('@')) {
       setErrorMsg('Please enter a valid email address.');
+      return;
+    }
+    if (!password || password.length < 4) {
+      setErrorMsg('Please enter a password (minimum 4 characters).');
       return;
     }
     if (mode === 'register' && !name.trim()) {
       setErrorMsg('Please enter your full name or guild name.');
       return;
     }
-    if (mode === 'login') {
-      loginUser(email.trim(), undefined, selectedRole);
-    } else {
-      registerUser(name.trim(), email.trim(), city.trim() || 'New Delhi, India', selectedRole);
+
+    setSubmitting(true);
+    try {
+      const res =
+        mode === 'login'
+          ? await loginUser(email.trim(), undefined, selectedRole, password)
+          : await registerUser(
+              name.trim(),
+              email.trim(),
+              city.trim() || 'New Delhi, India',
+              selectedRole,
+              password
+            );
+
+      if (!res.ok) {
+        setErrorMsg(res.error || 'Authentication failed.');
+        return;
+      }
+      setPassword('');
+      setIsAuthModalOpen(false);
+    } finally {
+      setSubmitting(false);
     }
-    setIsAuthModalOpen(false);
   };
 
   return (
@@ -113,6 +141,79 @@ export const AuthModal: React.FC = () => {
                 >
                   <Text style={styles.signOutText}>SIGN OUT</Text>
                 </TouchableOpacity>
+              </View>
+            )}
+
+            {/* Multi-Profile Instant Switcher */}
+            {profiles.length > 0 && (
+              <View style={{ marginBottom: 18 }}>
+                <Text style={styles.sectionLabel}>
+                  INSTANT PROFILE SWITCHER ({profiles.length} AVAILABLE)
+                </Text>
+                <View style={{ gap: 8 }}>
+                  {profiles.map((prof) => {
+                    const isCurrent = user.isAuthenticated && user.id === prof.id;
+                    const isUnlocked = unlockedProfileIds.includes(prof.id) || prof.is_seeded;
+                    return (
+                      <View
+                        key={prof.id}
+                        style={[
+                          styles.activeSessionCard,
+                          {
+                            marginBottom: 0,
+                            padding: 10,
+                            backgroundColor: isCurrent ? Colors.surfaceLight : '#FFFFFF',
+                            borderColor: isCurrent ? Colors.purpleDeep : Colors.border,
+                          },
+                        ]}
+                      >
+                        <TouchableOpacity
+                          style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 10 }}
+                          disabled={profileSwitching || isCurrent}
+                          onPress={async () => {
+                            setErrorMsg(null);
+                            const res = await switchProfile(prof.id);
+                            if (res.ok) {
+                              setSelectedRole(prof.role);
+                              setIsAuthModalOpen(false);
+                            } else if (res.needsPassword) {
+                              setMode('login');
+                              setErrorMsg(`Enter password to sign into ${prof.name}.`);
+                            } else if (res.error) {
+                              setErrorMsg(res.error);
+                            }
+                          }}
+                        >
+                          <View style={[styles.avatarCircle, { width: 34, height: 34, borderRadius: 17 }]}>
+                            <Text style={[styles.avatarText, { fontSize: 11 }]}>
+                              {prof.name.slice(0, 2).toUpperCase()}
+                            </Text>
+                          </View>
+                          <View style={{ flex: 1 }}>
+                            <Text style={styles.sessionName} numberOfLines={1}>
+                              {prof.name} {isCurrent ? '✓' : ''}
+                            </Text>
+                            <Text style={styles.sessionRoleTag}>
+                              {prof.role.toUpperCase()} · {prof.city} · {isUnlocked ? 'READY' : 'LOCKED'}
+                            </Text>
+                          </View>
+                        </TouchableOpacity>
+
+                        {!prof.is_seeded && unlockedProfileIds.includes(prof.id) && (
+                          <TouchableOpacity
+                            style={styles.signOutBtn}
+                            onPress={async () => {
+                              const res = await deleteProfile(prof.id);
+                              if (!res.ok && res.error) setErrorMsg(res.error);
+                            }}
+                          >
+                            <Text style={styles.signOutText}>REMOVE</Text>
+                          </TouchableOpacity>
+                        )}
+                      </View>
+                    );
+                  })}
+                </View>
               </View>
             )}
 
@@ -220,10 +321,15 @@ export const AuthModal: React.FC = () => {
                 Platform.OS === 'web' ? ({ backgroundImage: Gradients.purpleViolet } as any) : {},
               ]}
               onPress={handleSubmit}
+              disabled={submitting || profileSwitching}
             >
-              <Text style={styles.submitBtnText}>
-                {mode === 'login' ? 'SIGN IN TO MARKETPLACE →' : 'REGISTER ARTISAN / COLLECTOR →'}
-              </Text>
+              {submitting ? (
+                <ActivityIndicator size="small" color="#FFFFFF" />
+              ) : (
+                <Text style={styles.submitBtnText}>
+                  {mode === 'login' ? 'SIGN IN TO MARKETPLACE →' : 'REGISTER ARTISAN / COLLECTOR →'}
+                </Text>
+              )}
             </MagneticButton>
           </ScrollView>
         </View>

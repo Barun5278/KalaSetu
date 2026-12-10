@@ -33,51 +33,16 @@ if (Platform.OS === 'web') {
 }
 
 /**
- * Initializes Lenis smooth scrolling on Web with reduced-motion awareness.
+ * Smooth scrolling hook on Web.
+ * Note: React Native Web locks `html/body` to `height: 100%; overflow: hidden` and scrolls
+ * inside nested `<ScrollView>` containers. Attaching Lenis to `window` hijacks mouse-wheel
+ * events and blocks inner `<ScrollView>` scrolling, so we leave native wheel/trackpad
+ * scrolling enabled on the active scroll container.
  */
-export const useLenisSmoothScroll = (enabled: boolean = true) => {
+export const useLenisSmoothScroll = (_enabled: boolean = true) => {
   useEffect(() => {
-    if (
-      Platform.OS !== 'web' ||
-      !enabled ||
-      typeof LenisClass !== 'function' ||
-      typeof window === 'undefined'
-    ) {
-      return;
-    }
-
-    const prefersReduced =
-      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) return;
-
-    let lenis: any = null;
-    let rafId = 0;
-
-    try {
-      lenis = new LenisClass({
-        duration: 1.0,
-        easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        smoothWheel: true,
-        wheelMultiplier: 0.95,
-      });
-
-      const raf = (time: number) => {
-        lenis.raf(time);
-        if (ScrollTriggerInstance && typeof ScrollTriggerInstance.update === 'function') {
-          ScrollTriggerInstance.update();
-        }
-        rafId = requestAnimationFrame(raf);
-      };
-      rafId = requestAnimationFrame(raf);
-    } catch {
-      return;
-    }
-
-    return () => {
-      if (rafId) cancelAnimationFrame(rafId);
-      if (lenis && typeof lenis.destroy === 'function') lenis.destroy();
-    };
-  }, [enabled]);
+    // Native browser wheel & trackpad scrolling handles RNW ScrollViews reliably.
+  }, []);
 };
 
 interface RevealOnScrollProps {

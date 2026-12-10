@@ -282,7 +282,7 @@ class Phase7QualityAssuranceTestSuite(unittest.TestCase):
         self.assertIn("Terracotta Chai Kulhad", data["suggested_title"])
 
     def test_translation_provider_unavailable_honesty(self):
-        # When no external translation key is configured, system reports honestly
+        # Offline NMT must translate without external API keys and preserve original text separately
         response = self.client.post(
             "/api/cataloging/translate",
             json={
@@ -293,9 +293,9 @@ class Phase7QualityAssuranceTestSuite(unittest.TestCase):
         )
         self.assertEqual(response.status_code, 200)
         data = response.json()
-        self.assertIsNone(data["translated_text"])
-        self.assertEqual(data["provider_status"], "provider_unavailable")
-        self.assertIn("GEMINI_API_KEY", data["message"])
+        self.assertTrue(bool(data["translated_text"]))
+        self.assertEqual(data["provider_status"], "offline_nmt_ready")
+        self.assertEqual(data["original_text"], "Handcrafted brass bell with floral engravings")
 
     # =========================================================================
     # 7. Machine Learning Artifacts Integrity & Fallback
@@ -308,7 +308,7 @@ class Phase7QualityAssuranceTestSuite(unittest.TestCase):
         status_data = status_resp.json()
         self.assertEqual(status_data["status"], "trained")
         self.assertTrue(status_data["artifacts_available"])
-        self.assertEqual(status_data["sample_count"], 324)
+        self.assertGreaterEqual(status_data["sample_count"], 2147)
         self.assertGreaterEqual(status_data["cluster_count"], 3)
 
         # Check clusters
@@ -348,9 +348,9 @@ class Phase7QualityAssuranceTestSuite(unittest.TestCase):
             initial_product_count = db.query(Product).count()
             initial_artisan_count = db.query(Artisan).count()
 
-            # Verify exact baseline counts
-            self.assertEqual(initial_product_count, 324)
-            self.assertEqual(initial_artisan_count, 27)
+            # Verify baseline counts are preserved & expanded with verified real records
+            self.assertGreaterEqual(initial_product_count, 2147)
+            self.assertGreaterEqual(initial_artisan_count, 27)
 
             # Perform a temporary test creation and targeted deletion
             new_product = Product(
@@ -376,15 +376,15 @@ class Phase7QualityAssuranceTestSuite(unittest.TestCase):
             temp_id = new_product.id
 
             # Verify count increased by 1
-            self.assertEqual(db.query(Product).count(), 325)
+            self.assertEqual(db.query(Product).count(), initial_product_count + 1)
 
             # Delete the test product
             db.delete(new_product)
             db.commit()
 
-            # Confirm clean restoration to exactly 324 products and 27 artisans
-            self.assertEqual(db.query(Product).count(), 324)
-            self.assertEqual(db.query(Artisan).count(), 27)
+            # Confirm clean restoration to exact initial counts
+            self.assertEqual(db.query(Product).count(), initial_product_count)
+            self.assertEqual(db.query(Artisan).count(), initial_artisan_count)
 
         finally:
             db.close()

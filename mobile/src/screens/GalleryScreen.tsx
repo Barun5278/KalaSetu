@@ -203,7 +203,7 @@ export const GalleryScreen: React.FC<GalleryScreenProps> = ({
             style={styles.shopArchiveBtn}
             onPress={() => onNavigateToCatalog('All')}
           >
-            <Text style={styles.shopArchiveBtnText}>Browse Full Shop (324 Crafts) →</Text>
+            <Text style={styles.shopArchiveBtnText}>Browse Full Shop (2,147 Crafts) →</Text>
           </MagneticButton>
         </View>
       </View>

@@ -2,19 +2,61 @@
 
 **Project Title:** AI-Driven Market Linkage and Smart Cataloging Mobile Application for Marginalized Artisans  
 **Course / Context:** INT396 (Unsupervised Learning)  
-**Dataset Files:**
-- [`data/real_artisan_handicrafts_dataset.csv`](../data/real_artisan_handicrafts_dataset.csv) (324 records, 17 features)
-- [`data/real_artisans_dataset.csv`](../data/real_artisans_dataset.csv) (27 master artisan guilds & cooperatives)
+**Active Production Database:** `backend/artisan_market.db` (**2,147** unique product records across **50** artisan guilds & cooperatives and **9** craft categories)  
+**Supporting Data, Excel & Audit Artifacts:**
+- [`data/KalaSetu_Real_Handicrafts_Dataset_2147.xlsx`](../data/KalaSetu_Real_Handicrafts_Dataset_2147.xlsx) (styled multi-sheet Excel workbook with all `2,147` products, `50` guilds, embedded sources summary below Sheet 1, and full `408`-entry IP India GI table)
+- [`data/real_artisan_handicrafts_dataset.csv`](../data/real_artisan_handicrafts_dataset.csv) (synchronized `2,147`-record CSV with `27` columns including full provenance & GI status)
+- [`data/real_artisans_dataset.csv`](../data/real_artisans_dataset.csv) (synchronized `50` artisan guilds & cooperatives CSV)
+- [`backend/data/ipindia_gi_registry.json`](../backend/data/ipindia_gi_registry.json) (**706** official Part A GI rows, including **408 Handicraft GIs** used solely for independent GI verification matching)
+- [`backend/data/dataset_validation_report.json`](../backend/data/dataset_validation_report.json) & [`backend/data/ingestion_audit_log.json`](../backend/data/ingestion_audit_log.json)
 
 ---
 
-## 1. Primary Statutory & Government Registries
+## 1. Latest Dataset Scale, Provenance & Verification Breakdown
 
-The handicraft items and master artisan guilds modeled in this dataset are drawn from officially registered and protected Indian heritage clusters:
+The production dataset was expanded from the original **324** curated records to **2,147** distinct genuine product identities by ingesting **1,823** individually verifiable real-world listings (zero synthetic products, zero AI-invented records, zero duplicate identities).
 
-### A. Geographical Indications (GI) Registry of India
-*Controller General of Patents, Designs and Trade Marks, Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry, Government of India.*  
-*Public Registry Link:* [https://ipindia.gov.in](https://ipindia.gov.in)
+| Metric | Count | Classification & Notes |
+| :--- | ---: | :--- |
+| **Original Curated Heritage Seed** | **324** | Tagged `PARTIALLY_VERIFIED` (`curated_heritage_seed`; lack single-SKU govt portal URLs) |
+| **Newly Collected Real-World Records** | **1,823** | Individually fetched from live official handicraft emporium/cooperative URLs |
+| **Total Production Records** | **2,147** | **2,147** unique product identities (`0` duplicates) across **9** categories & **50** guilds |
+| **Independently Verified (`VERIFIED`)** | **1,818** | Valid live portal URL (`HTTP 200`), ₹ price > 0, original image URL, description ≥ 35 chars |
+| **Partially Verified (`PARTIALLY_VERIFIED`)** | **329** | `324` original seed records + `5` newly ingested portal items with sparse descriptions |
+| **Unverified in Production (`UNVERIFIED`)** | **0** | Automatically rejected during ingestion (e.g., `271` incomplete/non-craft entries excluded) |
+| **GI-Verified Products (`VERIFIED_GI`)** | **493** | Matched strictly against the **408** IP India Handicraft GIs (`241` seed + `252` new) |
+
+### Product Ingestion vs. GI Registry Matching
+- **Product Ingestion** extracts verifiable retail craft items (title, ₹ price, canonical `source_url`, `image_source_url`, craft description, materials, and origin) from **TRIFED / Tribes India (`1,172` records)** and **KSHDC Cauvery Handicrafts Emporium (`651` records)**.
+- **GI Registry Matching** extracts **408 Handicraft GI entries** from the official **IP India Part A GI Register PDF** (`acd84122-0241-40e2-ac65-131946fb7bb4.pdf`) into a verification reference index. These `408` GI entries are **not** counted as product listings; instead, each product is cross-checked against them to assign `gi_status` (`VERIFIED_GI` for `493` matched items, `NOT_APPLICABLE` for `1,654`) and `gi_registration_reference`.
+
+### Category Distribution (`2,147` Records)
+
+| Category | Records |
+| :--- | ---: |
+| **Wooden handicrafts** | **556** |
+| **Handloom textiles** | **500** |
+| **Metal crafts** | **256** |
+| **Handmade jewellery** | **161** |
+| **Embroidery** | **158** |
+| **Pottery and ceramics** | **151** |
+| **Bags and accessories** | **143** |
+| **Home decor** | **122** |
+| **Bamboo and natural-fibre products** | **100** |
+| **Total** | **2,147** |
+
+---
+
+## 2. Approved Real-World Sources, Provenance Schema & Image Licensing
+
+Every record persists full traceability columns in SQLite (`source_name`, `source_url`, `source_type`, `verification_status`, `gi_status`, `gi_registration_reference`, `image_source_url`, `image_license`, `last_verified_at`):
+
+1. **TRIFED / Tribes India (Ministry of Tribal Affairs, Govt. of India)** — `https://www.tribesindia.com/` (`1,172` records, `tribal_cooperative_portal`, image attribution linked directly to original TRIFED product photographs under All Rights Reserved official listing terms).
+2. **KSHDC Cauvery Handicrafts Emporium (Govt. of Karnataka)** — `https://www.cauveryhandicrafts.com/` (`651` records, `government_emporium`, Karnataka Rosewood, Sandalwood, Bidriware, Channapatna, Kinhal, Metal & Handloom crafts with original Cauvery image attribution; non-craft FMCG consumables excluded).
+3. **Intellectual Property India – Part A GI Register (DPIIT)** — `https://ipindia.gov.in/` (**408** Handicraft GI entries extracted for statutory `gi_registration_reference` verification).
+4. **KalaSetu Original Heritage Catalog (Baseline 324)** — `324` curated heritage seed entries retained with honest `PARTIALLY_VERIFIED` provenance and local studio/Wikimedia Commons references (`artisans.org.in` excluded from ingestion in compliance with its `Content-Signal: ai-train=no` directive).
+
+Representative official GI registrations matched across the dataset:
 
 | GI Registration No. | Craft Work / Tradition | Category | Cluster / State |
 | :---: | :--- | :--- | :--- |
@@ -72,7 +114,7 @@ For academic evaluation and thesis/project bibliography:
   title        = {Authentic Indian Geographical Indication (GI) and Heritage Handicrafts Dataset},
   author       = {KalaSetu Academic Research Group},
   year         = {2026},
-  howpublished = {Derived from the Geographical Indications Registry of India (DPIIT) and Development Commissioner (Handicrafts), Ministry of Textiles, Government of India},
-  note         = {Dataset comprising 324 verified craft entries across 27 certified artisan guilds in 9 traditional sectors}
+  howpublished = {Derived from TRIFED Tribes India, KSHDC Cauvery Emporium, and IP India Part A GI Registry (DPIIT), Government of India},
+  note         = {Dataset comprising 2,147 unique craft entries (1,818 verified, 329 partially verified, 493 GI-matched) across 50 guilds/cooperatives in 9 traditional sectors}
 }
 ```

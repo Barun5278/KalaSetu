@@ -71,6 +71,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
   const [trendingProducts, setTrendingProducts] = useState<Product[]>([]);
   const [featuredArtisans, setFeaturedArtisans] = useState<Artisan[]>([]);
+  const [totalProducts, setTotalProducts] = useState<number>(2147);
+  const [totalArtisans, setTotalArtisans] = useState<number>(50);
+  const [selectedK, setSelectedK] = useState<number>(12);
   const [loading, setLoading] = useState(true);
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
@@ -85,10 +88,15 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   const loadData = async () => {
     setLoading(true);
     try {
-      const [prods, arts] = await Promise.all([
-        apiService.getProducts({ page_size: 40 }),
+      const [paged, arts, mlStatus] = await Promise.all([
+        apiService.getPaginatedProducts({ page: 1, page_size: 40 }),
         apiService.getArtisans(),
+        apiService.getMLStatus().catch(() => null),
       ]);
+      const prods = paged.items || [];
+      if (typeof paged.total === 'number' && paged.total > 0) setTotalProducts(paged.total);
+      if (arts && arts.length > 0) setTotalArtisans(arts.length);
+      if (mlStatus && typeof mlStatus.selected_k === 'number') setSelectedK(mlStatus.selected_k);
       // Curate a diverse showcase across distinct categories rather than 8 items from row 1-8
       const seenCats = new Set<string>();
       const diverse: Product[] = [];
@@ -139,7 +147,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   const exhibitionPreview = EXHIBITION_GALLERY_ITEMS.slice(0, 4);
 
   return (
-    <ScrollView style={styles.pageRoot} contentContainerStyle={styles.pageContent} showsVerticalScrollIndicator={false}>
+    <ScrollView style={styles.pageRoot} contentContainerStyle={styles.pageContent} showsVerticalScrollIndicator={true}>
       {/* ================================================================== */}
       {/* 1. ROYAL INDIGO & BRASS LUXURY HERO SECTION                        */}
       {/* ================================================================== */}
@@ -196,7 +204,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </Text>
 
             <Text style={styles.heroSubcopy}>
-              Step inside India’s workshops, looms, and pottery kilns. Collect 324 authentic Geographical Indication masterworks shaped directly by 27 heritage artisan guilds with transparent fair-trade returns.
+              Step inside India’s workshops, looms, and pottery kilns. Collect {totalProducts.toLocaleString()} authentic Indian crafts shaped by {totalArtisans} regional guilds & cooperatives with transparent fair-trade returns.
             </Text>
 
             <View style={styles.heroCtaRow}>
@@ -217,11 +225,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
             {/* Tasteful Mini Editorial Highlights (not boxy admin pills) */}
             <View style={styles.heroFootnoteRow}>
-              <Text style={styles.heroFootnote}>✓ 324 GI Certified Works</Text>
+              <Text style={styles.heroFootnote}>✓ {totalProducts.toLocaleString()} Real Craft Records</Text>
               <Text style={styles.heroFootnoteDot}>·</Text>
-              <Text style={styles.heroFootnote}>✓ 27 Master Guilds</Text>
+              <Text style={styles.heroFootnote}>✓ 493 GI-Verified Works</Text>
               <Text style={styles.heroFootnoteDot}>·</Text>
-              <Text style={styles.heroFootnote}>✓ 100% Direct Artisan Surplus</Text>
+              <Text style={styles.heroFootnote}>✓ {totalArtisans} Producer Guilds</Text>
             </View>
           </View>
 
@@ -389,7 +397,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               style={styles.pillOutlineBtn}
               onPress={() => onNavigateToCatalog('All')}
             >
-              <Text style={styles.pillOutlineBtnText}>Shop All 324 Crafts →</Text>
+              <Text style={styles.pillOutlineBtnText}>Shop All {totalProducts.toLocaleString()} Crafts →</Text>
             </TouchableOpacity>
           </View>
 
@@ -515,7 +523,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </Text>
             </View>
             <TouchableOpacity style={styles.pillOutlineBtn} onPress={onNavigateToArtisans}>
-              <Text style={styles.pillOutlineBtnText}>Explore All 27 Guilds →</Text>
+              <Text style={styles.pillOutlineBtnText}>Explore All {totalArtisans} Guilds →</Text>
             </TouchableOpacity>
           </View>
 
@@ -546,7 +554,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </Text>
               <View style={styles.impactActions}>
                 <TouchableOpacity style={styles.impactBtnLight} onPress={onNavigateToML}>
-                  <Text style={styles.impactBtnLightText}>Explore ML Lab (k=8) →</Text>
+                  <Text style={styles.impactBtnLightText}>Explore ML Lab (k={selectedK}) →</Text>
                 </TouchableOpacity>
                 <TouchableOpacity style={styles.impactBtnOutline} onPress={onNavigateToCataloging}>
                   <Text style={styles.impactBtnOutlineText}>Open Artisan Studio</Text>
@@ -556,20 +564,20 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
             <View style={styles.impactNumbersGrid}>
               <View style={styles.impactStatBox}>
-                <Text style={styles.impactStatNum}>324</Text>
-                <Text style={styles.impactStatLabel}>Real GI Products</Text>
+                <Text style={styles.impactStatNum}>{totalProducts.toLocaleString()}</Text>
+                <Text style={styles.impactStatLabel}>Verified & Heritage Crafts</Text>
               </View>
               <View style={styles.impactStatBox}>
-                <Text style={styles.impactStatNum}>27</Text>
-                <Text style={styles.impactStatLabel}>Certified Guilds</Text>
+                <Text style={styles.impactStatNum}>{totalArtisans}</Text>
+                <Text style={styles.impactStatLabel}>Artisan & Guild Groups</Text>
               </View>
               <View style={styles.impactStatBox}>
-                <Text style={styles.impactStatNum}>26</Text>
-                <Text style={styles.impactStatLabel}>Heritage Clusters</Text>
+                <Text style={styles.impactStatNum}>493</Text>
+                <Text style={styles.impactStatLabel}>GI-Verified Works</Text>
               </View>
               <View style={styles.impactStatBox}>
-                <Text style={styles.impactStatNum}>92%</Text>
-                <Text style={styles.impactStatLabel}>Producer Return</Text>
+                <Text style={styles.impactStatNum}>9</Text>
+                <Text style={styles.impactStatLabel}>Craft Categories</Text>
               </View>
             </View>
           </View>
@@ -625,7 +633,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
             <View style={styles.footerLinksCol}>
               <Text style={styles.footerColHeading}>MARKETPLACE</Text>
-              <TouchableOpacity onPress={() => onNavigateToCatalog('All')}><Text style={styles.footerLink}>Shop 324 GI Crafts</Text></TouchableOpacity>
+              <TouchableOpacity onPress={() => onNavigateToCatalog('All')}><Text style={styles.footerLink}>Shop {totalProducts.toLocaleString()} Crafts</Text></TouchableOpacity>
               <TouchableOpacity onPress={onNavigateToCategories}><Text style={styles.footerLink}>Browse Categories</Text></TouchableOpacity>
               <TouchableOpacity onPress={onNavigateToGallery}><Text style={styles.footerLink}>Craft Exhibition Gallery</Text></TouchableOpacity>
               <TouchableOpacity onPress={onNavigateToArtisans}><Text style={styles.footerLink}>Master Artisan Guilds</Text></TouchableOpacity>
